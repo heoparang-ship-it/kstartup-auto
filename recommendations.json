@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-11-29",
-  "updated_at_kst": "2026-11-29T02:25:44+09:00",
+  "updated_at_kst": "2026-11-29T07:18:43+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -15264,7 +15264,7 @@
           "region": {
             "pass": false,
             "value": "전국",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "biz_enyy": {
             "pass": true,
@@ -15294,7 +15294,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "positive_hit": {
             "pass": true,
@@ -15305,7 +15305,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "stage": {
             "level": "green",
@@ -15328,7 +15328,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "사업명에 지역 포함 (부산)"
           }
         ],
         "audit_flags": [],
@@ -24683,9 +24683,7 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2027 지역 창업 솔버톤 대회"
-    ],
+    "expired": [],
     "new_added": [],
     "updated_today": [],
     "stats": {
@@ -24693,7 +24691,7 @@
       "yellow": 48,
       "orange": 122,
       "red_excluded": 0,
-      "expired_removed": 1,
+      "expired_removed": 0,
       "total_pool": 189,
       "rss_total": 176,
       "raw_fetched": 56
@@ -24972,10 +24970,10 @@
     },
     {
       "date": "2026-11-29",
-      "at_kst": "2026-11-29T02:25:44+09:00",
+      "at_kst": "2026-11-29T07:18:43+09:00",
       "new": 0,
       "updated": 0,
-      "expired": 1,
+      "expired": 0,
       "total": 189,
       "red_excluded": 0
     }
