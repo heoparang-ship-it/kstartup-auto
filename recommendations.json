@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-11-30",
-  "updated_at_kst": "2026-11-30T02:29:26+09:00",
+  "updated_at_kst": "2026-11-30T07:21:42+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -14907,7 +14907,7 @@
           "region": {
             "pass": false,
             "value": "전국",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "biz_enyy": {
             "pass": true,
@@ -14937,7 +14937,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "positive_hit": {
             "pass": true,
@@ -14948,7 +14948,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "stage": {
             "level": "green",
@@ -14971,7 +14971,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "사업명에 지역 포함 (부산)"
           }
         ],
         "audit_flags": [],
@@ -24326,11 +24326,7 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "취약분야 상시 컨설팅 11월 참가자 모집 공고",
-      "모두의 창업 등 정부지원사업 완벽 대비! 「1:1 창업 멘토링」 참가자 모집",
-      "2026년 한국외대 창업보육센터 입주기업 모집 공고"
-    ],
+    "expired": [],
     "new_added": [],
     "updated_today": [],
     "stats": {
@@ -24338,9 +24334,9 @@
       "yellow": 47,
       "orange": 120,
       "red_excluded": 0,
-      "expired_removed": 3,
+      "expired_removed": 0,
       "total_pool": 186,
-      "rss_total": 173,
+      "rss_total": 170,
       "raw_fetched": 55
     }
   },
@@ -24617,10 +24613,10 @@
     },
     {
       "date": "2026-11-30",
-      "at_kst": "2026-11-30T02:29:26+09:00",
+      "at_kst": "2026-11-30T07:21:42+09:00",
       "new": 0,
       "updated": 0,
-      "expired": 3,
+      "expired": 0,
       "total": 186,
       "red_excluded": 0
     }
