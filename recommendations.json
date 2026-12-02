@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-02",
-  "updated_at_kst": "2026-12-02T15:38:11+09:00",
+  "updated_at_kst": "2026-12-02T22:23:06+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -10893,7 +10893,7 @@
           "region": {
             "pass": false,
             "value": "전국",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "biz_enyy": {
             "pass": true,
@@ -10923,7 +10923,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "positive_hit": {
             "pass": true,
@@ -10934,7 +10934,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "사업명에 지역 포함 (부산)"
           },
           "stage": {
             "level": "green",
@@ -10957,7 +10957,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "사업명에 지역 포함 (부산)"
           }
         ],
         "audit_flags": [],
@@ -20107,7 +20107,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -20137,7 +20137,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -20148,7 +20148,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -20171,7 +20171,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -21416,23 +21416,15 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "G20 인천 유치 응원 영상 공모전 공고 (stale)",
-      "[ART-AI ACADEMY] AI 숏폼 워크숍",
-      "[한양대학교]  AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
-      "서부 경기문화창조허브 공간입주 18기 입주기업 모집"
-    ],
-    "new_added": [
-      "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
-      "[행사] 취·창업 통합 네트워킹 행사 「2026 나루 Chat」"
-    ],
+    "expired": [],
+    "new_added": [],
     "updated_today": [],
     "stats": {
       "green": 16,
       "yellow": 42,
       "orange": 104,
       "red_excluded": 0,
-      "expired_removed": 4,
+      "expired_removed": 0,
       "total_pool": 162,
       "rss_total": 151,
       "raw_fetched": 47
@@ -21711,10 +21703,10 @@
     },
     {
       "date": "2026-12-02",
-      "at_kst": "2026-12-02T15:38:11+09:00",
-      "new": 2,
+      "at_kst": "2026-12-02T22:23:06+09:00",
+      "new": 0,
       "updated": 0,
-      "expired": 4,
+      "expired": 0,
       "total": 162,
       "red_excluded": 0
     }
