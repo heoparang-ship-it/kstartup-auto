@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-08",
-  "updated_at_kst": "2026-12-08T07:35:14+09:00",
+  "updated_at_kst": "2026-12-08T13:44:01+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -19834,7 +19834,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -19864,7 +19864,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -19875,7 +19875,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -19898,7 +19898,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -21143,36 +21143,15 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "예비창업가 및 기업 담당자를 위한 기술금융과 기술가치평가 입문과정",
-      "여주(인천)휴게소 청년창업매장 입점자 모집공고",
-      "2026 서강리더스포럼 「세상을 바꾸는 질문」",
-      "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집",
-      "『춘천시 1인 창조기업 지원센터 입주기업 모집 』공고 (11월)",
-      "Startup OI Osaka #Beauty & Wellness Tech",
-      "2027 서귀포시 STARTUPBAY  입주기업 9기 모집(~12/07)",
-      "dcamp startup OI #지역실증 현장 청중 모집"
-    ],
-    "new_added": [
-      "2026 년 법인 이익잉여금·가지급금 정리 무료 사전검진 지원사업",
-      "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
-      "2027년 창업 및 충북지역기업지원사업설명회",
-      "창업기업 ESC 경영전략 및 위기관리 무료 특강",
-      "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
-      "2026년 서울형 R&D 성과공유회 개최 안내",
-      "[도봉구청년창업센터] 2027년 신규 입주기업 모집",
-      "10분 안에 설득하는 IR 피칭 자료 작성법 특강",
-      "2026 창업보육센터·충북지방중소벤처기업청 수출상담회 안내",
-      "[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
-      "인천스타트업파크 2027년 1차 신규 입주기업 모집공고"
-    ],
+    "expired": [],
+    "new_added": [],
     "updated_today": [],
     "stats": {
       "green": 13,
       "yellow": 33,
       "orange": 110,
       "red_excluded": 0,
-      "expired_removed": 8,
+      "expired_removed": 0,
       "total_pool": 156,
       "rss_total": 151,
       "raw_fetched": 41
@@ -21451,10 +21430,10 @@
     },
     {
       "date": "2026-12-08",
-      "at_kst": "2026-12-08T07:35:14+09:00",
-      "new": 11,
+      "at_kst": "2026-12-08T13:44:01+09:00",
+      "new": 0,
       "updated": 0,
-      "expired": 8,
+      "expired": 0,
       "total": 156,
       "red_excluded": 0
     }
