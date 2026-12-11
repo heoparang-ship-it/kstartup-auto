@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-11",
-  "updated_at_kst": "2026-12-11T11:24:22+09:00",
+  "updated_at_kst": "2026-12-11T16:52:47+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -11717,6 +11717,61 @@
       }
     },
     {
+      "pbancSn": "itp_11388",
+      "title": "2027년 스마트 해양빌리지 수행기업 모집공고",
+      "agency": "인천테크노파크 항공센터",
+      "deadline": "2026-12-18",
+      "url": "https://itp.or.kr/intro.asp?tmid=13&seq=11388",
+      "tier": "orange",
+      "note": "인천 매칭이지만 항공 불일치",
+      "classify_evidence": {
+        "summary_reason": "인천 매칭이지만 항공 불일치",
+        "category_hints": [
+          "incheon",
+          "itp",
+          "항공센터"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "ITP 진행중 항목"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-18",
+            "detail": "ITP 마감일"
+          },
+          "region": {
+            "pass": true,
+            "value": "인천",
+            "detail": "ITP=인천 거점"
+          }
+        },
+        "axis_scores": {
+          "region": "green",
+          "stage": "green",
+          "industry": "orange",
+          "nature": "orange",
+          "qualification": "green"
+        },
+        "exclusion_flags": [],
+        "audit_flags": [],
+        "tier_logic": "ITP 항공센터 부서별 룰 → orange",
+        "classify_version": "v8.3-itp"
+      },
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "structured": {
+        "source_kind": "itp",
+        "itp_seq": "11388",
+        "itp_dept": "항공센터",
+        "attachments": [],
+        "recruiting": true,
+        "region": "인천"
+      }
+    },
+    {
       "pbancSn": "179934",
       "title": "[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담",
       "agency": "인탑스 주식회사",
@@ -18726,7 +18781,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "biz_enyy": {
             "pass": true,
@@ -18756,7 +18811,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "positive_hit": {
             "pass": true,
@@ -18767,7 +18822,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "stage": {
             "level": "green",
@@ -18790,7 +18845,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "지역 한정 desc: '경상남도 소재'"
+            "msg": "사업명에 지역 포함 (경남)"
           },
           {
             "axis": "industry",
@@ -20035,27 +20090,18 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2027년 상반기「IBK창공(創工) UNIST캠프」모집 공고",
-      "2027년 상반기 「IBK창공(創工) 서울대캠프」 모집 공고",
-      "「2027년 농촌창업 경진대회」 참가자 모집",
-      "2026 DDM  Startup Home Coming (우리의 성장이 만드는 변화)",
-      "「유니콘 랩(U-Lab) 대구」2026년 3차 입주기업 모집 공고",
-      "[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집",
-      "2026년 여성창업 멘토링 및 컨설팅 참여자 모집공고",
-      "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집"
-    ],
+    "expired": [],
     "new_added": [
-      "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고"
+      "2027년 스마트 해양빌리지 수행기업 모집공고"
     ],
     "updated_today": [],
     "stats": {
       "green": 13,
       "yellow": 32,
-      "orange": 103,
+      "orange": 104,
       "red_excluded": 0,
-      "expired_removed": 8,
-      "total_pool": 148,
+      "expired_removed": 0,
+      "total_pool": 149,
       "rss_total": 139,
       "raw_fetched": 38
     }
@@ -20333,11 +20379,11 @@
     },
     {
       "date": "2026-12-11",
-      "at_kst": "2026-12-11T11:24:22+09:00",
+      "at_kst": "2026-12-11T16:52:47+09:00",
       "new": 1,
       "updated": 0,
-      "expired": 8,
-      "total": 148,
+      "expired": 0,
+      "total": 149,
       "red_excluded": 0
     }
   ]
