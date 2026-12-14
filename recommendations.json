@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-14",
-  "updated_at_kst": "2026-12-14T09:38:15+09:00",
+  "updated_at_kst": "2026-12-14T14:59:35+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -16878,7 +16878,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -16908,7 +16908,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -16919,7 +16919,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -16942,7 +16942,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -18187,16 +18187,7 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2027년 디지털기술융합센터 입주기업 모집공고(1차)",
-      "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
-      "[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
-      "2027년 「송파ICT청년창업지원센터」 입주 모집 공고",
-      "[서울소셜벤처허브] 2027년 서울소셜벤처허브 1차 신규 입주기업 모집",
-      "[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
-      "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
-      "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\"  참여자 모집"
-    ],
+    "expired": [],
     "new_added": [],
     "updated_today": [],
     "stats": {
@@ -18204,7 +18195,7 @@
       "yellow": 25,
       "orange": 94,
       "red_excluded": 0,
-      "expired_removed": 8,
+      "expired_removed": 0,
       "total_pool": 132,
       "rss_total": 125,
       "raw_fetched": 33
@@ -18483,10 +18474,10 @@
     },
     {
       "date": "2026-12-14",
-      "at_kst": "2026-12-14T09:38:15+09:00",
+      "at_kst": "2026-12-14T14:59:35+09:00",
       "new": 0,
       "updated": 0,
-      "expired": 8,
+      "expired": 0,
       "total": 132,
       "red_excluded": 0
     }
