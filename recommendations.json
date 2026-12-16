@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-16",
-  "updated_at_kst": "2026-12-16T13:12:01+09:00",
+  "updated_at_kst": "2026-12-16T16:34:21+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -3364,6 +3364,64 @@
       },
       "raw_content": "2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)\n사업안내 바로가기\n지원분야\n사업화\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n대덕특구본부 혁신기업지원실\n지역\n전국\n접수기간\n2026-11-01 ~ 2026-12-31 18:00\n주관기관명\n연구개발특구진흥재단\n대상\n전체\n창업업력\n전체\n연락처\n042-865-8972\n2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)\n새로운 성장동력인 국가전략기술 분야의 시장 선점을 위해 공공기술을 활용하여 신속한 사업화를 추진하는 기업을 지원합니다.\n2026년 11월 01일\n연구개발특구진흥재단\n신청방법 및 대상\n신청기간\n2026.11.01(일) 09:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.31(목) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n1. 대중견기업 오픈이노베이션 프로그램 운영자\n2. 중견기업 및 중소기업 신사업 스핀오프 사업부\n3. 스타트업 및 중소기업\n4. 투자기관/지원기관\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n온라인 구글폼 신청\n기술수요조사서 (필수제출), 기업 및 기관 소개자료 (있을 시 제출)\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n신청서 접수\n신청서 접수 후 개별 인터뷰 실시 (선착순)\n지원내용\n사업화 컨설팅\n기업 수요에 맞춰 대덕특구 사업화 연계 컨설팅 (기술발굴 및 매칭 등)\n문의처\n운영기관\n(주)티투비 윤준호 책임 042-341-0907\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n딥테크혁신성장플랫폼_공공기술_11월~12월.pdf\n바로보기\n다운로드\n[붙임1] 기술수요조사서_양식.hwp\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
       "raw_fetched_at": "2026-11-03"
+    },
+    {
+      "pbancSn": "itp_11395",
+      "title": "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
+      "agency": "인천테크노파크 AI혁신센터",
+      "deadline": "2026-12-31",
+      "url": "https://itp.or.kr/intro.asp?tmid=13&seq=11395",
+      "tier": "green",
+      "note": "인천 매칭 + AI (sinhon.life Claude PWA / 엑스컴 SW)",
+      "classify_evidence": {
+        "summary_reason": "인천 매칭 + AI (sinhon.life Claude PWA / 엑스컴 SW)",
+        "category_hints": [
+          "incheon",
+          "itp",
+          "AI혁신센터"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "ITP 진행중 항목"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-31",
+            "detail": "ITP 마감일"
+          },
+          "region": {
+            "pass": true,
+            "value": "인천",
+            "detail": "ITP=인천 거점"
+          }
+        },
+        "axis_scores": {
+          "region": "green",
+          "stage": "green",
+          "industry": "green",
+          "nature": "green",
+          "qualification": "green"
+        },
+        "exclusion_flags": [],
+        "audit_flags": [],
+        "tier_logic": "ITP AI혁신센터 부서별 룰 → green",
+        "classify_version": "v8.3-itp"
+      },
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "structured": {
+        "source_kind": "itp",
+        "itp_seq": "11395",
+        "itp_dept": "AI혁신센터",
+        "attachments": [
+          "첨부 1. 지원사업 신청서 및 실증계획서(서식1).hwp\">\r\n\t\t\t\t첨부 1. 지원사업 신청서 및 실증계획서(서식1).hwp(117KB)",
+          "첨부 2. 부속서류 서식(서식2-5).hwp\">\r\n\t\t\t\t첨부 2. 부속서류 서식(서식2-5).hwp(121KB)"
+        ],
+        "recruiting": true,
+        "region": "인천"
+      }
     },
     {
       "pbancSn": "itp_11307",
@@ -15666,7 +15724,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -15696,7 +15754,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -15707,7 +15765,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -15730,7 +15788,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -16975,24 +17033,18 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집",
-      "블루포인트파트너스 스타팅포인트 Bay7 참여팀 모집",
-      "2026년 벤처나라 벤처창업기업제품 등록 지원제도 기관 추천 희망 기업 모집",
-      "2026년 특허출원·등록 비용 바우처 지원사업 18차(하반기 11차)",
-      "26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
-      "창업기업 ESC 경영전략 및 위기관리 무료 특강",
-      "2026 창업보육센터·충북지방중소벤처기업청 수출상담회 안내"
+    "expired": [],
+    "new_added": [
+      "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고"
     ],
-    "new_added": [],
     "updated_today": [],
     "stats": {
-      "green": 12,
+      "green": 13,
       "yellow": 22,
       "orange": 88,
       "red_excluded": 0,
-      "expired_removed": 7,
-      "total_pool": 122,
+      "expired_removed": 0,
+      "total_pool": 123,
       "rss_total": 115,
       "raw_fetched": 29
     }
@@ -17270,11 +17322,11 @@
     },
     {
       "date": "2026-12-16",
-      "at_kst": "2026-12-16T13:12:01+09:00",
-      "new": 0,
+      "at_kst": "2026-12-16T16:34:21+09:00",
+      "new": 1,
       "updated": 0,
-      "expired": 7,
-      "total": 122,
+      "expired": 0,
+      "total": 123,
       "red_excluded": 0
     }
   ]
