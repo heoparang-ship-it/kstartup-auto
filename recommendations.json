@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-18",
-  "updated_at_kst": "2026-12-18T00:42:27+09:00",
+  "updated_at_kst": "2026-12-18T05:08:17+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -14489,7 +14489,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "biz_enyy": {
             "pass": true,
@@ -14519,7 +14519,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "positive_hit": {
             "pass": true,
@@ -14530,7 +14530,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "stage": {
             "level": "green",
@@ -14553,7 +14553,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "지역 한정 desc: '경상남도 소재'"
+            "msg": "사업명에 지역 포함 (경남)"
           },
           {
             "axis": "industry",
@@ -15798,12 +15798,7 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
-      "2026년 서울형 R&D 성과공유회 개최 안내",
-      "[도봉구청년창업센터] 2027년 신규 입주기업 모집",
-      "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고"
-    ],
+    "expired": [],
     "new_added": [],
     "updated_today": [],
     "stats": {
@@ -15811,7 +15806,7 @@
       "yellow": 21,
       "orange": 79,
       "red_excluded": 0,
-      "expired_removed": 4,
+      "expired_removed": 0,
       "total_pool": 113,
       "rss_total": 105,
       "raw_fetched": 28
@@ -16090,10 +16085,10 @@
     },
     {
       "date": "2026-12-18",
-      "at_kst": "2026-12-18T00:42:27+09:00",
+      "at_kst": "2026-12-18T05:08:17+09:00",
       "new": 0,
       "updated": 0,
-      "expired": 4,
+      "expired": 0,
       "total": 113,
       "red_excluded": 0
     }
