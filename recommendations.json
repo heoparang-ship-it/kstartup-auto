@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-21",
-  "updated_at_kst": "2026-12-21T00:06:51+09:00",
+  "updated_at_kst": "2026-12-21T04:43:01+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -15683,7 +15683,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "biz_enyy": {
             "pass": true,
@@ -15713,7 +15713,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "positive_hit": {
             "pass": true,
@@ -15724,7 +15724,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "지역 한정 desc: '경상남도 소재'"
+            "detail": "사업명에 지역 포함 (경남)"
           },
           "stage": {
             "level": "green",
@@ -15747,7 +15747,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "지역 한정 desc: '경상남도 소재'"
+            "msg": "사업명에 지역 포함 (경남)"
           },
           {
             "axis": "industry",
@@ -16992,11 +16992,7 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2026 년 법인 이익잉여금·가지급금 정리 무료 사전검진 지원사업",
-      "[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담",
-      "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)"
-    ],
+    "expired": [],
     "new_added": [],
     "updated_today": [],
     "stats": {
@@ -17004,7 +17000,7 @@
       "yellow": 27,
       "orange": 78,
       "red_excluded": 0,
-      "expired_removed": 3,
+      "expired_removed": 0,
       "total_pool": 123,
       "rss_total": 113,
       "raw_fetched": 38
@@ -17283,10 +17279,10 @@
     },
     {
       "date": "2026-12-21",
-      "at_kst": "2026-12-21T00:06:51+09:00",
+      "at_kst": "2026-12-21T04:43:01+09:00",
       "new": 0,
       "updated": 0,
-      "expired": 3,
+      "expired": 0,
       "total": 123,
       "red_excluded": 0
     }
