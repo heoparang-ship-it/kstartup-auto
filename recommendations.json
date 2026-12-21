@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "last_updated": "2026-12-21",
-  "updated_at_kst": "2026-12-21T04:43:01+09:00",
+  "last_updated": "2026-12-22",
+  "updated_at_kst": "2026-12-22T03:43:34+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -2407,183 +2407,6 @@
   ],
   "items": [
     {
-      "pbancSn": "179267",
-      "title": "[무료제공] ICT 규제샌드박스 AI 기반 규제확인 서비스",
-      "agency": "정보통신산업진흥원",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179267",
-      "tier": "green",
-      "note": "structured 완전 매칭 (전국/사업화)",
-      "classify_evidence": {
-        "summary_reason": "structured 완전 매칭 (전국/사업화)",
-        "category_hints": [
-          "ai",
-          "budget"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "직접 자금성 (사업화)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "structured 완전 매칭 (전국/사업화)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "green",
-            "detail": "직접 자금성 (사업화)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "1순위: 5축 모두 green + 강한 긍정 매칭",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179267,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-09-15",
-        "end_date": "2026-12-21",
-        "agency_type": "공공기관",
-        "biz_class": "사업화",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "ICT 기업",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "과학기술정보통신부와 정보통신산업진흥원은 「정보통신 진흥 및 융합 활성화 등에 관한 특별법」에 따라 ICT 규제샌드박스를 운영하고 있습니다.\r\n\r\n최근 AI 등 ICT 신산업의 확산으로 새로운 서비스와 사업 모델에 다양한 규제가 복합적으로 적용되면서, 기업이 사업 추진에 앞서 관련 규제를 파악하고 대응하는 데 어려움이 커지고 있습니다.\r\n이에 과학기술정보통신부와 정보통신산업진흥원은 기업이 사업 또는 서비스와 관련된 규제를 보다 쉽고 신속하게 확인할 수 있도록 「ICT 규제샌드박스 AI 기반 규제확인 서비스」를 제공하고 있습니다.\r\n\r\n본 서비스는 기업이 추진하고자 하는 사업 또는 서비스를 입력하면 AI를 통해 관련 규제를 확인할 수 있어, 사업 추진 전 규제 사항을 미리 검토하는데 활용할 수 있습니다.\r\n특히 ICT 규제샌드박스 제도 활용을 희망하거나 관련 규제에 관심이 있는 기업을 대상으로 서비스 이용권을 무료로 제공하오니, 규제 확인 및 제도 활용을 검토하고 계신 기업의 많은 관심과 이용을 부탁드립니다.\r\n\r\n서비스 이용을 희망하시는 경우, 아래 안내된 방법을 통해 신청해 주시기 바랍니다.",
-        "integrated_name": "[무료제공] ICT 규제샌드박스 AI 기반 규제확인 서비스",
-        "apply_online": "https://www.sandbox.or.kr/board/noticeDetail.do?bdSeq=1162",
-        "apply_guide": "www.sandbox.or.kr/board/noticeDetail.do?bdSeq=1162"
-      },
-      "raw_content": "ICT 규제샌드박스 AI 기반 규제확인 서비스\n사업안내 바로가기\n지원분야\n사업화\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n규제혁신팀\n지역\n전국\n접수기간\n2026-09-15 ~ 2026-12-21 18:00\n주관기관명\n정보통신산업진흥원\n대상\n전체\n창업업력\n전체\n연락처\n0439315455\nICT 규제샌드박스 AI 기반 규제확인 서비스\n과학기술정보통신부와 정보통신산업진흥원은 「정보통신 진흥 및 융합 활성화 등에 관한 특별법」에 따라 ICT 규제샌드박스를 운영하고 있습니다.\n최근 AI 등 ICT 신산업의 확산으로 새로운 서비스와 사업 모델에 다양한 규제가 복합적으로 적용되면서, 기업이 사업 추진에 앞서 관련 규제를 파악하고 대응하는 데 어려움이 커지고 있습니다.\n이에 과학기술정보통신부와 정보통신산업진흥원은 기업이 사업 또는 서비스와 관련된 규제를 보다 쉽고 신속하게 확인할 수 있도록 「ICT 규제샌드박스 AI 기반 규제확인 서비스」를 제공하고 있습니다.\n본 서비스는 기업이 추진하고자 하는 사업 또는 서비스를 입력하면 AI를 통해 관련 규제를 확인할 수 있어, 사업 추진 전 규제 사항을 미리 검토하는데 활용할 수 있습니다.\n특히 ICT 규제샌드박스 제도 활용을 희망하거나 관련 규제에 관심이 있는 기업을 대상으로 서비스 이용권을 무료로 제공하오니, 규제 확인 및 제도 활용을 검토하고 계신 기업의 많은 관심과 이용을 부탁드립니다.\n서비스 이용을 희망하시는 경우, 아래 안내된 방법을 통해 신청해 주시기 바랍니다.\n2026년 09월 15일\n정보통신산업진흥원\n신청방법 및 대상\n신청기간\n2026.09.15(화) 15:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.21(월) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\nICT 기업\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n불필요\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n선착순 300개사\n지원내용\nICT 규제샌드박스 AI 기반 규제 확인 서비스 이용 안내\n생성형 AI를 활용해 신기술 서비스에 적용되는 규제와 인허가 필요 여부를 근거 조항과 함께 보다 신속하고 편리하게 확인할 수 있습니다.\n어떤 서비스인가요?\n준비 중인 사업 내용을 입력하면 확인이 필요한 규제를 유형별로 정리해 드립니다.\n각 항목에는 판단의 근거가 되는 법령·조항이 함께 표시됩니다.\n주요 기능\n- 규제 유형 분류 : 위법·급기 소지/ 인허가·신고 / 규정 공백 / 상시 준수\n- 근거 조항 제시 : 판단마다 관련 법령과 해당 조항을 함께 표시\n- 소관 부처·참고자료 안내 : 어디에 확인해야 하는지까지 함께 정리\n이런 기업이 이용할 수 있어요\n- ICT 규제샌드박스 신청을 준비 중인 기업\n- 신기술 서비스 사업화를 준비 중인 기업\n- 관련 규제 및 인허가 필요 여부 확인이 필요한 기업\n이용 대상\n- 선착순 300개 기업(기업당 계정 1개 제공)\nhttps://www.sandbox.or.kr/board/noticeDetail.do?bdSeq=1162\n문의처\n043)931-5455\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\nICT 규제샌드박스 AI 기반 규제확인 서비스 이용 안내.png\n바로보기\n다운로드\nICT 규제샌드박스 AI 기반 규제확인 서비스 이용 안내.hwp\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "raw_fetched_at": "2026-09-18",
-      "last_changed_at": "2026-09-22"
-    },
-    {
-      "pbancSn": "itp_11352",
-      "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-      "agency": "인천테크노파크 스타트업파크센터",
-      "deadline": "2026-12-21",
-      "url": "https://itp.or.kr/intro.asp?tmid=13&seq=11352",
-      "tier": "green",
-      "note": "인천 매칭 + 스타트업파크 (엑스컴 부평 본점)",
-      "classify_evidence": {
-        "summary_reason": "인천 매칭 + 스타트업파크 (엑스컴 부평 본점)",
-        "category_hints": [
-          "incheon",
-          "itp",
-          "스타트업파크센터"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "ITP 진행중 항목"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "ITP 마감일"
-          },
-          "region": {
-            "pass": true,
-            "value": "인천",
-            "detail": "ITP=인천 거점"
-          }
-        },
-        "axis_scores": {
-          "region": "green",
-          "stage": "green",
-          "industry": "green",
-          "nature": "green",
-          "qualification": "green"
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "ITP 스타트업파크센터 부서별 룰 → green",
-        "classify_version": "v8.3-itp"
-      },
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "source_kind": "itp",
-        "itp_seq": "11352",
-        "itp_dept": "스타트업파크센터",
-        "attachments": [
-          "붙임1. 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고.pdf\">\r\n\t\t\t\t붙임1. 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고.pdf(398KB)",
-          "붙임2. 인천스타트업파크 부스트 스타트업 MWC 2027 전시 참가지원 신청서(양식).hwp\">\r\n\t\t\t\t붙임2. 인천스타트업파크 부스트 스타트업 MWC 2027 전시 참가지원 신청서(양식).hwp(78KB)"
-        ],
-        "recruiting": true,
-        "region": "인천"
-      }
-    },
-    {
       "pbancSn": "179935",
       "title": "2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고",
       "agency": "국립대학법인 인천대학교",
@@ -2683,7 +2506,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179935,
         "integrated": true,
@@ -2752,7 +2575,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11366",
@@ -2861,7 +2684,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179991,
         "integrated": false,
@@ -2978,7 +2801,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180000,
         "integrated": false,
@@ -3096,7 +2919,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179984,
         "integrated": false,
@@ -3213,7 +3036,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179997,
         "integrated": false,
@@ -3275,7 +3098,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "structured 완전 매칭 (전국/사업화)",
       "connect": "",
       "classify_evidence": {
@@ -3462,7 +3285,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176076,
         "integrated": false,
@@ -3579,7 +3402,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 175783,
         "integrated": false,
@@ -3698,7 +3521,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179675,
         "integrated": false,
@@ -3767,7 +3590,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11395",
@@ -3873,7 +3696,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180006,
         "integrated": false,
@@ -3942,7 +3765,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11307",
@@ -4001,7 +3824,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11404",
@@ -4104,7 +3927,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179902,
         "integrated": false,
@@ -4173,7 +3996,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11139",
@@ -4182,467 +4005,6 @@
         "recruiting": true,
         "region": "인천"
       }
-    },
-    {
-      "pbancSn": "179896",
-      "title": "2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고",
-      "agency": "서울특별시 양천구청",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179896",
-      "tier": "yellow",
-      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "category_hints": [],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179896,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-11-26",
-        "end_date": "2026-12-21",
-        "agency_type": "공공기관",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "일반인,일반기업,1인 창조기업",
-        "apply_target_desc": "- 공고일 기준(‘26.11.26.) 사업자 등록이 완료된 기업\r\n - 입주 확정시 공유오피스 계약 후 2개월 이내 「양천 공공오」로 사업자등록증 본점 주소 이전이 가능한 기업",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "2027년「양천공공오(공공형 공유오피스)」입주기업 모집 공고",
-        "integrated_name": "2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고",
-        "apply_online": "",
-        "apply_guide": ""
-      },
-      "raw_content": "2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고\n지원분야\n시설ㆍ공간ㆍ보육\n대상연령\n만 20세 이상 ~ 만 39세 이하, 만 40세 이상\n기관구분\n공공기관\n담당부서\n일자리경제과\n지역\n전국\n접수기간\n2026-11-26 ~ 2026-12-11 18:00\n주관기관명\n서울특별시 양천구청\n대상\n일반인, 일반기업, 1인 창조기업\n창업업력\n전체\n연락처\n02-2620-4806\n서울특별시 양천구 공고 제2026-2071호\n2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고\n2027년「양천공공오(공공형 공유오피스)」입주기업 모집 공고\n2026년 11월 26일\n서울특별시 양천구청\n신청방법 및 대상\n신청기간\n2026.11.26(목) 09:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.11(금) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n이메일 접수 : hmhmh2@yangcheon.go.kr\n신청대상\n- 공고일 기준(‘26.11.26.) 사업자 등록이 완료된 기업\n- 입주 확정시 공유오피스 계약 후 2개월 이내 「양천 공공오」로 사업자등록증 본점 주소 이전이 가능한 기업\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n입주신청서, 사업계획서, 개인정보 수집이용동의서, 사업자등록 본점 주소이전 확약서, 대표자 주민등록초본, 사업자등록증, 법인등기부등본(해당시), 국세 지방세 완납증명서, 국민연금 사업자 가입자 명부, 가점 항목 증빙서류\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n1차 서면평가, 2차 대면심사\n입주모집개요\n2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고\n□ 양천공공오(양천구 공공형 공유오피스)\n❍ 주 소 : 서울시 양천구 목동 515-5 지상 2,3,4층 (층별 약 150평)\n- 2층 : 라운지, 카페테리어, 집중업무공간, 회의실, 우편실, 창고 등\n- 3층·4층 : 입주기업 사무실 (층별 11개, 총 22개 호실 ※24시간 운영)\n□ 모집규모 : 2개 기업 [3인실 ① (‘27.2.1.부터 입주가능), 8인실 ① (’27.1.1.부터 입주가능)]\n□ 모집대상\n- 공고일 기준(‘26.11.26.) 사업자 등록이 완료된 기업\n- 입주 확정시 공유오피스 계약 후 2개월 이내 「양천 공공오」로 사업자등록증 본점 주소 이전이 가능한 기업\n□ 이 용 료 : 임대료〔16,370원/㎡(월, 부가세별도)〕 + 관리비(월별 부과)\n※ 양천구 정책변경 및 공시지가 변동에 따라 임대료 변동될 수 있음\n- 304호(‘27.2.1. 입주가능) : 3인실,  전용면적 14.55㎡,  월 임대료(vat별도) 238,200원,\n- 406호(‘27.1.1. 입주가능) : 8인실,  전용면적 34.45㎡,  월 임대료(vat별도) 563,990원\n□ 접수기간 : 2026. 11. 26.(목) 09:00 ~ 2026. 12. 11.(금) 18:00\n□ 지원내용 : 독립된 입주공간 및 편의시설 제공[유료]\n□ 입주기간 : 계약일로부터 1년 ※ 최대 3년(연장평가 후 1년씩 연장)\n□ 신청방법 : 신청서류 작성하여 이메일 제출 (hmhmh2@yangcheon.go.kr)\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n지원내용\n독립된 입주공간 및 편의시설 제공[유료]\n문의처\n02-2620-4806\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n모집 공고문(2027 양천공공오 입주기업 모집).hwpx\n바로보기\n다운로드\n제출서식(2027 양천공공오 입주기업 모집).hwpx\n바로보기\n다운로드\n양천공공오 내부사진(2층 라운지 및 카페테리아).png\n바로보기\n다운로드\n양천공공오 내부사진(3,4층 기업입주공간).png\n바로보기\n다운로드\n사진 설명2- 양천공공오 내부사진(3,4층 기업입주공간).txt\n바로보기\n다운로드\n사진설명-양천공공오 내부사진(2층 라운지 및 카페테리아).txt\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n목록",
-      "raw_fetched_at": "2026-11-28",
-      "last_changed_at": "2026-12-05"
-    },
-    {
-      "pbancSn": "179987",
-      "title": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트",
-      "agency": "서초창업스테이션",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987",
-      "tier": "yellow",
-      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "category_hints": [],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만",
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179987,
-        "integrated": true,
-        "recruiting": true,
-        "start_date": "2026-12-11",
-        "end_date": "2026-12-21",
-        "agency_type": "민간",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "투자·금융·경제 분야에 관심있는 예비·초기 창업자",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트에 참여를 희망하시는 분들의 많은 신청 부탁드립니다.",
-        "integrated_name": "서초창업스테이션 운영 사업",
-        "apply_online": "https://forms.gle/3uVsKtQDmtueTG1s8",
-        "apply_guide": "forms.gle/Hn52RPFiPiomLwyG8"
-      },
-      "raw_content": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트\n사업안내 바로가기\n지원분야\n시설ㆍ공간ㆍ보육\n대상연령\n전체\n기관구분\n민간\n담당부서\n서초창업스테이션\n지역\n전국\n접수기간\n2026-12-11 ~ 2026-12-21 23:59\n주관기관명\n(주)오픈놀\n대상\n전체\n창업업력\n예비창업자, 1년미만, 2년미만, 3년미만, 5년미만\n연락처\n07041855491\n투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트\n투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트에 참여를 희망하시는 분들의 많은 신청 부탁드립니다.\n2026년 12월 11일\n서초창업스테이션\n신청방법 및 대상\n신청기간\n2026.12.11(금) 00:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.21(월) 23:59\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n투자·금융·경제 분야에 관심있는 예비·초기 창업자\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n필수 제출서류 없음\n◦ 구글폼 작성 후 신청\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n신청과 동시에 참여 확정\n◦ 신청시 질문 1가지 필수 입력 후 제출\n행사안내\n행사 일시\n◦ 2026. 12. 22.(화) 14~17시\n행사장소\n◦ 서초AICT 우수기업센터 A동 컨퍼런스홀\n*서울 서초구 양재대로 12길 56\n참여 연사\n1. 금융·경제 전문가\n- 홍익대학교 경영대학 홍기훈 교수\n2. 콘텐츠·투자 전문가\n- 시그니카벤처스 김재형 대표\n3.  금융권 투자 강연\n- 하나은행 투자금융부 문경주 차장\n행사 타임테이블\n◦ 14:10 ~ 14:30 전문가 강연 Ⅰ : 금융권 투자 강연\n◦ 14:30 ~ 14:50 전문가 강연 Ⅱ : 콘텐츠 및 투자 관련 강연\n◦ 14:50 ~ 15:10 전문가 강연 Ⅲ : 금융·경제 강연\n◦ 15:10 ~ 15:20 쉬는 시간\n◦ 15:20 ~ 16:20 전문가 3인과 함께 하는 토크콘서트 진행\n◦ 16:20 ~ 17:00 자율 네트워킹\n◦ 17:00 ~               행사 종료\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n지원내용\n지원내용\n◦ 각 분야 전문가의 강연\n◦ 전문가 3인과 함께하는 토크콘서트\n◦ 자율 네트워킹\n문의처\n서초창업스테이션\n◦ 070-4185-5491\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "raw_fetched_at": "2026-12-19"
-    },
-    {
-      "pbancSn": "179988",
-      "title": "2026년 서울창업허브 창동 성과공유회",
-      "agency": "서울창업허브 창동",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
-      "tier": "yellow",
-      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "category_hints": [],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179988,
-        "integrated": true,
-        "recruiting": true,
-        "start_date": "2026-12-10",
-        "end_date": "2026-12-21",
-        "agency_type": "민간",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\r\n\r\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
-        "integrated_name": "서울창업허브 창동 운영",
-        "apply_online": "https://www.startup-plus.kr/project/PRJ007760",
-        "apply_guide": "www.startup-plus.kr/project/PRJ007760"
-      },
-      "raw_content": "2026년 서울창업허브 창동 성과공유회\n사업안내 바로가기\n지원분야\n시설ㆍ공간ㆍ보육\n대상연령\n전체\n기관구분\n민간\n담당부서\nAX혁신사업부\n지역\n전국\n접수기간\n2026-12-10 ~ 2026-12-21 17:00\n주관기관명\n서울창업허브 창동\n대상\n전체\n창업업력\n전체\n연락처\n02-3778-2723\n2026년 서울창업허브 창동 성과공유회\n서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.\n2026년 12월 10일\n서울창업허브 창동\n신청방법 및 대상\n신청기간\n2026.12.10(목) 09:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.21(월) 17:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n없음\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n없음\n행사안내\n행사 개요\n- 프로그램명: 2026년 서울창업허브 창동 성과공유회\n- 진행일시: 2026년 12월 23일(수) 14:00 ~ 18:00\n- 진행장소: 창동 아우르네 지하 1층 대강당 (서울 도봉구 마들로13길 84)\n- 참석대상: 서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등\n주요 프로그램\n- 1부. 성과발표 : 2026년 서울창업허브 창동 연간 운영 성과 발표\n- 2부. 시상 및 감사 : 우수기업 시상식 (입주기업 및 프로그램 참여기업) 및 업무협약 기관 감사패 수여식\n- 3부. 네트워킹 : 참석자 간 자율 네트워킹\n※ 상기 프로그램 일정 및 세부 내용은 운영 상황에 따라 일부 변경될 수 있습니다.\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n지원내용\n참여혜택\n- 유관기관 관계자들과의 네트워킹 기회 제공\n- 참여기업 대상 소정의 기념품 제공\n문의처\n서울창업허브 창동 운영팀\n02-3778-2723\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n[PDF] 포스터_성과공유회_서울창업허브창동.pdf\n바로보기\n다운로드\n포스터_성과공유회_서울창업허브창동.hwpx\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "raw_fetched_at": "2026-12-19"
-    },
-    {
-      "pbancSn": "179978",
-      "title": "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
-      "agency": "서울창업허브 창동",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978",
-      "tier": "yellow",
-      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "category_hints": [],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179978,
-        "integrated": true,
-        "recruiting": true,
-        "start_date": "2026-12-09",
-        "end_date": "2026-12-21",
-        "agency_type": "민간",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "대학생,일반인,대학,일반기업,1인 창조기업",
-        "apply_target_desc": "글로컬 미래도시 혁신 프로그램 창업 역량강화 특강에 참여한 선발 기업 또는 관내 맞춤형 창업 멘토링 참여 희망 기업",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "서울창업허브 창동에서 서울시립대학교 창업지원단과의 협력 프로그램 기반의 스타트업 역량 강화 1:1 전문가 멘토링을 진행하오니 많은 관심과 참여 바랍니다.",
-        "integrated_name": "서울창업허브 창동 운영",
-        "apply_online": "https://hubchangdong.startup-plus.kr/project/PRJ007702",
-        "apply_guide": "hubchangdong.startup-plus.kr/project/PRJ007702"
-      },
-      "raw_content": "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링\n사업안내 바로가기\n지원분야\n시설ㆍ공간ㆍ보육\n대상연령\n만 20세 이상 ~ 만 39세 이하, 만 40세 이상\n기관구분\n민간\n담당부서\nAX혁신사업부\n지역\n전국\n접수기간\n2026-12-09 ~ 2026-12-21 18:00\n주관기관명\n(주)오픈놀\n대상\n대학생, 일반인, 대학, 일반기업, 1인 창조기업\n창업업력\n전체\n연락처\n02-3778-2723\n2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링\n서울창업허브 창동에서 서울시립대학교 창업지원단과의 협력 프로그램 기반의 스타트업 역량 강화 1:1 전문가 멘토링을 진행하오니 많은 관심과 참여 바랍니다.\n2026년 12월 09일\n서울창업허브 창동\n공고 수정 내용\n2026.12.18 - 신청기한 연장(신청기한, 첨부파일 수정)\n신청방법 및 대상\n신청기간\n2026.12.09(수) 09:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.21(월) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n글로컬 미래도시 혁신 프로그램 창업 역량강화 특강에 참여한 선발 기업 또는 관내 맞춤형 창업 멘토링 참여 희망 기업\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n'스타트업플러스' 홈페이지에서 온라인 접수\n- 온라인 접수처 : https://www.startup-plus.kr/project/PRJ006983\n* 온라인 신청페이지 문항별 기입 및 첨부파일 제출('개인 및 기업정보 수집·이용·제공 동의서' 공고 내 서식 작성본 및 보유 IR 자료 PDF 파일로 제출)\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n창업기업 20개 사 선착순 선발\n- 글로컬 미래도시 혁신 프로그램 선발 기업 우선 선발\n- 서울창업허브 창동, 서울시립대학교 창업지원단 유관 기업 우선 선발\n- 홈페이지 신청서 최종 제출 시간 기준 선착순 선발\n교육안내\n추진 일정에 따른 온라인 1:1 컨설팅 진행\n- 멘토 매칭 : 2026. 11. 16. (월) ~ 12. 22. (화) / 매칭 결과 개별 연락 안내\n- 멘토링 기간 : 2026. 11. 16. (월) ~ 12. 27. (일) / 매칭 멘토와 일정 조율 통한 온라인 진행\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n문의처\n서울창업허브 창동 운영팀\n- 연락처 : 02-3778-2723\n- 이메일 : changdonghub@gmail.com\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n1. 공고문_글로컬 미래도시 혁신 프로그램(스타트업 역량 강화 전문가 멘토링)_기간연장.hwp\n바로보기\n다운로드\n2. 포스터_글로컬 미래도시 혁신 프로그램(스타트업 역량 강화 전문가 멘토링)_기간연장.pdf\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "raw_fetched_at": "2026-12-19"
     },
     {
       "pbancSn": "179908",
@@ -4741,7 +4103,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179908,
         "integrated": false,
@@ -4862,7 +4224,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179912,
         "integrated": false,
@@ -4979,7 +4341,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180005,
         "integrated": false,
@@ -5096,7 +4458,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179995,
         "integrated": false,
@@ -5213,7 +4575,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179994,
         "integrated": false,
@@ -5275,7 +4637,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "검토 매칭 (전국/멘토링ㆍ컨설팅ㆍ교육)",
       "connect": "",
       "classify_evidence": {
@@ -5586,7 +4948,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176129,
         "integrated": false,
@@ -5703,7 +5065,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 175366,
         "integrated": false,
@@ -5820,7 +5182,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178023,
         "integrated": false,
@@ -5937,7 +5299,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177844,
         "integrated": false,
@@ -6169,7 +5531,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178850,
         "integrated": false,
@@ -6287,7 +5649,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-05-29",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177837,
         "integrated": false,
@@ -6405,7 +5767,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179853,
         "integrated": false,
@@ -6526,7 +5888,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179992,
         "integrated": false,
@@ -6641,7 +6003,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179901,
         "integrated": false,
@@ -6756,7 +6118,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179890,
         "integrated": false,
@@ -6871,7 +6233,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180011,
         "integrated": false,
@@ -6988,7 +6350,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180004,
         "integrated": false,
@@ -7057,7 +6419,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11347",
@@ -7162,7 +6524,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177721,
         "integrated": false,
@@ -7277,7 +6639,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 171419,
         "integrated": false,
@@ -7301,370 +6663,6 @@
       "raw_content": "[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\n지원분야\n인력\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n글로벌진출팀\n지역\n전국\n접수기간\n2024-12-03 ~ 2026-12-30 00:00\n주관기관명\n창업진흥원\n대상\n전체\n창업업력\n전체\n연락처\n02-3440-7348\nMinistry of SMEs and Startups Announcement No. 2024 – 592\n[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\nWe are pleased to announce that applications for recommendations for the \"Startup Korea Special Visa\" will be accepted on a rolling basis, and this visa will be issued upon the recommendation of the Ministry of SMEs and Startups (“MSS”), following an evaluation of the startup’s feasibility and innovativeness.\n2024년 12월 03일\nMinister of SMEs and Startups\n신청방법 및 대상\n신청기간\n2024.12.03(화) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.30(수) 00:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\nRepresentative of a (prospective) startup who is not a Korean national and The (prospective) startup must meet the eligibility criteria outlined in the Support for Small and Medium Enterprise Establishment Act.\n* Reference to the Announcement\n제외대상\n* Reference to the Announcement\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\nRecommendation application form\nBusiness plan\nA copy of passport or alien registration certificate\nA copy of corporate registration certificate or business registration certificate\nCo-representative verification document issued by the K-Scouter    (if necessary)\nConsent to provision, use and collection of personal information\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\nEvaluation Process\nEvaluation will be conducted in the following order\n(1) Review of requirements → (2) Presentation evaluation → (3) The jugding committee\n지원내용\nIssuance of「Startup Korea Special Visa」recommendation letter\n문의처\n(Questions on application) Global Startup Center\n-E-mail : startup.korea.visa@gmail.com\n-Phone : +82-2-3440-7346 (Office Hour : 9am-6pm, Korean Time)\n(Other questions) KISED Global Expansion Team\n-E-mail : now@kised.or.kr\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf\n바로보기\n다운로드\nAnnouncement on Application for Recommendations for the “Startup Korea Special Visa”.pdf\n바로보기\n다운로드\nRecommendation application form.docx\n바로보기\n다운로드\nBusiness Plan.docx\n바로보기\n다운로드\nConsent to provision, use and co",
       "raw_fetched_at": "2026-05-05",
       "last_changed_at": "2026-11-25"
-    },
-    {
-      "pbancSn": "179939",
-      "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-      "agency": "(재)인천테크노파크",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939",
-      "tier": "orange",
-      "note": "인천 매칭 (인천테크노파크)",
-      "classify_evidence": {
-        "summary_reason": "인천 매칭 (인천테크노파크)",
-        "category_hints": [
-          "incheon",
-          "global"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "인천",
-            "detail": "인천 매칭 (인천테크노파크)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,7년미만)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": false,
-            "detail": "업종 한정 (바이오)"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,7년미만)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (글로벌)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "인천 매칭 (인천테크노파크)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "인천 매칭 (인천테크노파크)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "인천 매칭 (인천테크노파크)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,7년미만)"
-          },
-          "industry": {
-            "level": "orange",
-            "detail": "업종 한정 (바이오)"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (글로벌)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [
-          {
-            "axis": "industry",
-            "severity": "high",
-            "msg": "업종 한정 (바이오)"
-          }
-        ],
-        "audit_flags": [],
-        "tier_logic": "3순위 (조건 충족하나 일부 축 제약): 인천 매칭 (인천테크노파크)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179939,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-12-01",
-        "end_date": "2026-12-21",
-        "agency_type": "공공기관",
-        "biz_class": "글로벌",
-        "region": "인천",
-        "biz_enyy": "7년미만,10년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "일반기업",
-        "apply_target_desc": "○  글로벌 진출역량과 의사가 있고, 상용화 가능한 제품이나 서비스를 보유하고 있는 4차산업·바이오융합 분야의 스타트업\r\n       ※ 출장자 중 최소 1인 이상 영어 능통자를 보유하여야 함\r\n○  공고 마감일을 기준으로 창업 7년 이내 인천 본사/공장/연구소 기업\r\n       (중소기업창업 지원법에 의거 신산업 창업 분야는 10년까지 신청 가능)",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "MWC 2027 참가를 희망하는 인천 스타트업을 모집합니다. 현지 투자자 및 글로벌 파트너와의 비즈니스 기회를 희망하는 인천 소재 스타트업의 많은 관심과 적극적인 신청 바랍니다.",
-        "integrated_name": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-        "apply_online": "https://www.startuppark.kr/main/business/view.do?sq=428&TP=modify&search=",
-        "apply_guide": "www.startuppark.kr/main/business/view.do?sq=428&TP=modify&search="
-      }
-    },
-    {
-      "pbancSn": "179971",
-      "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
-      "agency": "숭실대학교 캠퍼스타운사업단",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971",
-      "tier": "orange",
-      "note": "AI 포지셔닝 가능 (인공지능)",
-      "classify_evidence": {
-        "summary_reason": "AI 포지셔닝 가능 (인공지능)",
-        "category_hints": [
-          "ai"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": false,
-            "value": "서울",
-            "detail": "서울 대학 (숭실대)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (창업교육)"
-          },
-          "region_keyword": {
-            "pass": false,
-            "detail": "서울 대학 (숭실대)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "AI 포지셔닝 가능 (인공지능)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "orange",
-            "detail": "서울 대학 (숭실대)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (창업교육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [
-          {
-            "axis": "region",
-            "severity": "high",
-            "msg": "서울 대학 (숭실대)"
-          }
-        ],
-        "audit_flags": [],
-        "tier_logic": "3순위 (AI 리포지셔닝): AI 포지셔닝 가능 (인공지능)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179971,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-12-08",
-        "end_date": "2026-12-21",
-        "agency_type": "교육기관",
-        "biz_class": "창업교육",
-        "region": "서울",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "캠퍼스타운 입주기업, (예비)창업기업, AI 기반 기업 종사자, AI 관련 전공 학사 이상",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "본 과정은 AI의 기본 원리를 바탕으로 데이터를 준비하는 방법부터 문서를 근거로 답하는 RAG구성까지 이론과 실습을 병행하는 프로그램입니다.\r\n많은 관심과 참여 부탁드립니다.",
-        "integrated_name": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
-        "apply_online": "https://forms.gle/4icoCErRJ7eUUDkJ8",
-        "apply_guide": "startup.ssu.ac.kr/board/notice/4113?boardEnName=notice"
-      }
-    },
-    {
-      "pbancSn": "179965",
-      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
-      "agency": "서울그린바이오허브 센터장",
-      "deadline": "2026-12-21",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
-      "tier": "orange",
-      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "category_hints": [
-          "budget"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-21",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": false,
-            "detail": "업종 한정 (바이오)"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": false,
-            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "orange",
-            "detail": "업종 한정 (바이오)"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [
-          {
-            "axis": "industry",
-            "severity": "high",
-            "msg": "업종 한정 (바이오)"
-          }
-        ],
-        "audit_flags": [],
-        "tier_logic": "3순위 (아이디어·우회 가능): 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
-      "structured": {
-        "pbanc_sn_int": 179965,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-21",
-        "agency_type": "민간",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
-        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "1. 예비/극초기 : 예비창업자 ~ 모집 공고일 기준 사업을 개시한 날로부터 1년 미만 기업\r\n2. 초기/성장 : 모집 공고일 기준 사업을 개시한 날부터 1년 이상 7년 미만 기업",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "서울특별시에서는 대한민국 농식품 산업의 경쟁력을 강화하고, 농식품 유니콘 기업 육성을 통해 양질의 일자리 창출에 기여할 수 있는 혁신적인 아이디어와 사업화 역량을 갖춘 서울그린바이오허브(구.서울먹거리창업센터) 창업자(예비창업자 포함) 모집을 다음과 같이 공고하오니 많은 신청바랍니다.",
-        "integrated_name": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
-        "apply_online": "https://seoulfoodstartup.org/program/apply_status",
-        "apply_guide": "seoulfoodstartup.org/"
-      }
     },
     {
       "pbancSn": "180008",
@@ -7774,7 +6772,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180008,
         "integrated": false,
@@ -7901,7 +6899,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179941,
         "integrated": false,
@@ -8023,7 +7021,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179953,
         "integrated": false,
@@ -8144,7 +7142,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179993,
         "integrated": false,
@@ -8270,7 +7268,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179947,
         "integrated": false,
@@ -8391,7 +7389,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179887,
         "integrated": false,
@@ -8510,7 +7508,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179977,
         "integrated": false,
@@ -8631,7 +7629,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180002,
         "integrated": false,
@@ -8753,7 +7751,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179910,
         "integrated": true,
@@ -8879,7 +7877,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178453,
         "integrated": true,
@@ -9005,7 +8003,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177922,
         "integrated": false,
@@ -9066,7 +8064,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 지자체 기관 의심 (창업보육센터: 남서울대학교 창업보육센터)",
       "connect": "",
       "classify_evidence": {
@@ -9203,7 +8201,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 지자체 기관 의심 (재단법인 접두사: (재)충북과학기술혁신원장)",
       "connect": "",
       "classify_evidence": {
@@ -9338,7 +8336,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "검토 매칭 (전국/멘토링ㆍ컨설팅ㆍ교육)",
       "connect": "",
       "classify_evidence": {
@@ -9471,7 +8469,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: 대구노동권익센터)",
       "connect": "",
       "classify_evidence": {
@@ -9601,7 +8599,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 지자체 기관 의심 (재단법인 접두사: (재)창원산업진흥원)",
       "connect": "",
       "classify_evidence": {
@@ -9734,7 +8732,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: (사)부산경영자총협회)",
       "connect": "",
       "classify_evidence": {
@@ -9872,7 +8870,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: 대구노동권익센터)",
       "connect": "",
       "classify_evidence": {
@@ -10063,7 +9061,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176856,
         "integrated": false,
@@ -10184,7 +9182,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176855,
         "integrated": false,
@@ -10303,7 +9301,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176810,
         "integrated": false,
@@ -10422,7 +9420,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176741,
         "integrated": false,
@@ -10543,7 +9541,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176739,
         "integrated": false,
@@ -10662,7 +9660,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176566,
         "integrated": false,
@@ -10785,7 +9783,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176563,
         "integrated": false,
@@ -10906,7 +9904,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176497,
         "integrated": true,
@@ -11035,7 +10033,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176442,
         "integrated": false,
@@ -11162,7 +10160,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176224,
         "integrated": false,
@@ -11288,7 +10286,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 175849,
         "integrated": true,
@@ -11420,7 +10418,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 173424,
         "integrated": false,
@@ -11540,7 +10538,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178017,
         "integrated": true,
@@ -11661,7 +10659,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-13",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178113,
         "integrated": false,
@@ -11785,7 +10783,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177957,
         "integrated": false,
@@ -11916,7 +10914,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177970,
         "integrated": false,
@@ -12037,7 +11035,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178214,
         "integrated": true,
@@ -12163,7 +11161,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178445,
         "integrated": false,
@@ -12284,7 +11282,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178489,
         "integrated": false,
@@ -12412,7 +11410,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178527,
         "integrated": true,
@@ -12534,7 +11532,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177432,
         "integrated": false,
@@ -12657,7 +11655,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178835,
         "integrated": false,
@@ -12778,7 +11776,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 178990,
         "integrated": false,
@@ -13023,7 +12021,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179258,
         "integrated": false,
@@ -13146,7 +12144,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179618,
         "integrated": false,
@@ -13265,7 +12263,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179704,
         "integrated": false,
@@ -13393,7 +12391,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179866,
         "integrated": true,
@@ -13512,7 +12510,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179921,
         "integrated": false,
@@ -13633,7 +12631,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179938,
         "integrated": true,
@@ -13754,7 +12752,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179937,
         "integrated": false,
@@ -13875,7 +12873,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179933,
         "integrated": false,
@@ -14002,7 +13000,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179930,
         "integrated": false,
@@ -14123,7 +13121,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179925,
         "integrated": false,
@@ -14242,7 +13240,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179969,
         "integrated": true,
@@ -14363,7 +13361,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179996,
         "integrated": false,
@@ -14491,7 +13489,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179976,
         "integrated": false,
@@ -14613,7 +13611,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180010,
         "integrated": false,
@@ -14734,7 +13732,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180003,
         "integrated": false,
@@ -14855,7 +13853,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179920,
         "integrated": false,
@@ -14982,7 +13980,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 180007,
         "integrated": false,
@@ -15104,7 +14102,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179951,
         "integrated": false,
@@ -15233,7 +14231,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179985,
         "integrated": false,
@@ -15360,7 +14358,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179979,
         "integrated": false,
@@ -15479,7 +14477,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179980,
         "integrated": false,
@@ -15600,7 +14598,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179999,
         "integrated": false,
@@ -15660,7 +14658,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "검토 매칭 (TIPS)",
       "connect": "",
       "classify_evidence": {
@@ -15683,7 +14681,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -15713,7 +14711,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -15724,7 +14722,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -15747,7 +14745,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -15863,7 +14861,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176085,
         "integrated": false,
@@ -15987,7 +14985,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179595,
         "integrated": false,
@@ -16109,7 +15107,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 175817,
         "integrated": false,
@@ -16229,7 +15227,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179656,
         "integrated": false,
@@ -16354,7 +15352,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179685,
         "integrated": true,
@@ -16473,7 +15471,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 179577,
         "integrated": false,
@@ -16592,7 +15590,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177944,
         "integrated": false,
@@ -16711,7 +15709,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-05-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 177493,
         "integrated": false,
@@ -16832,7 +15830,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "structured": {
         "pbanc_sn_int": 176286,
         "integrated": false,
@@ -16894,7 +15892,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "note": "3순위 (참고용): 사업명에 지역 포함 (부산)",
       "connect": "",
       "classify_evidence": {
@@ -16992,30 +15990,31 @@
     }
   ],
   "_meta": {
-    "expired": [],
+    "expired": [
+      "[무료제공] ICT 규제샌드박스 AI 기반 규제확인 서비스",
+      "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+      "2027년 양천공공오(공공형 공유오피스) 입주기업 모집 공고",
+      "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트",
+      "2026년 서울창업허브 창동 성과공유회",
+      "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
+      "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+      "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
+      "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집"
+    ],
     "new_added": [],
     "updated_today": [],
     "stats": {
-      "green": 18,
-      "yellow": 27,
-      "orange": 78,
+      "green": 16,
+      "yellow": 23,
+      "orange": 75,
       "red_excluded": 0,
-      "expired_removed": 0,
-      "total_pool": 123,
-      "rss_total": 113,
-      "raw_fetched": 38
+      "expired_removed": 9,
+      "total_pool": 114,
+      "rss_total": 105,
+      "raw_fetched": 33
     }
   },
   "history": [
-    {
-      "date": "2026-11-21",
-      "at_kst": "2026-11-21T07:27:02+09:00",
-      "new": 0,
-      "updated": 0,
-      "expired": 0,
-      "total": 200,
-      "red_excluded": 0
-    },
     {
       "date": "2026-11-22",
       "at_kst": "2026-11-22T06:18:12+09:00",
@@ -17284,6 +16283,15 @@
       "updated": 0,
       "expired": 0,
       "total": 123,
+      "red_excluded": 0
+    },
+    {
+      "date": "2026-12-22",
+      "at_kst": "2026-12-22T03:43:34+09:00",
+      "new": 0,
+      "updated": 0,
+      "expired": 9,
+      "total": 114,
       "red_excluded": 0
     }
   ]
