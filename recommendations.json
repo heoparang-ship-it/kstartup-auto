@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-23",
-  "updated_at_kst": "2026-12-23T01:32:55+09:00",
+  "updated_at_kst": "2026-12-23T06:10:55+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -4363,6 +4363,121 @@
       "raw_fetched_at": "2026-12-19"
     },
     {
+      "pbancSn": "179988",
+      "title": "2026년 서울창업허브 창동 성과공유회",
+      "agency": "서울창업허브 창동",
+      "deadline": "2026-12-23",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
+      "tier": "yellow",
+      "note": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
+      "classify_evidence": {
+        "summary_reason": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
+        "category_hints": [],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-23",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": true,
+            "value": "전국",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "exclude_target": {
+            "pass": true,
+            "value": "",
+            "detail": "자격 제한 없음"
+          },
+          "industry": {
+            "pass": true,
+            "detail": "업종 제한 없음"
+          },
+          "qualification": {
+            "pass": true,
+            "detail": "자격 제한 없음"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "region_keyword": {
+            "pass": true,
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "positive_hit": {
+            "pass": true,
+            "detail": "검토 매칭 (전국/시설ㆍ공간ㆍ보육)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "green",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "industry": {
+            "level": "green",
+            "detail": "업종 제한 없음"
+          },
+          "nature": {
+            "level": "yellow",
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "qualification": {
+            "level": "green",
+            "detail": "자격 제한 없음"
+          }
+        },
+        "exclusion_flags": [],
+        "audit_flags": [],
+        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/시설ㆍ공간ㆍ보육)",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "structured": {
+        "pbanc_sn_int": 179988,
+        "integrated": true,
+        "recruiting": true,
+        "start_date": "2026-12-10",
+        "end_date": "2026-12-23",
+        "agency_type": "민간",
+        "biz_class": "시설ㆍ공간ㆍ보육",
+        "region": "전국",
+        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
+        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
+        "apply_target_desc": "서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\r\n\r\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
+        "integrated_name": "서울창업허브 창동 운영",
+        "apply_online": "https://www.startup-plus.kr/project/PRJ007760",
+        "apply_guide": "www.startup-plus.kr/project/PRJ007760"
+      },
+      "raw_content": "2026년 서울창업허브 창동 성과공유회\n사업안내 바로가기\n지원분야\n시설ㆍ공간ㆍ보육\n대상연령\n전체\n기관구분\n민간\n담당부서\nAX혁신사업부\n지역\n전국\n접수기간\n2026-12-10 ~ 2026-12-23 11:00\n주관기관명\n서울창업허브 창동\n대상\n전체\n창업업력\n전체\n연락처\n02-3778-2723\n2026년 서울창업허브 창동 성과공유회\n서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.\n2026년 12월 10일\n서울창업허브 창동\n신청방법 및 대상\n신청기간\n2026.12.10(목) 09:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.23(수) 11:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n없음\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n없음\n행사안내\n행사 개요\n- 프로그램명: 2026년 서울창업허브 창동 성과공유회\n- 진행일시: 2026년 12월 23일(수) 14:00 ~ 18:00\n- 진행장소: 창동 아우르네 지하 1층 대강당 (서울 도봉구 마들로13길 84)\n- 참석대상: 서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등\n주요 프로그램\n- 1부. 성과발표 : 2026년 서울창업허브 창동 연간 운영 성과 발표\n- 2부. 시상 및 감사 : 우수기업 시상식 (입주기업 및 프로그램 참여기업) 및 업무협약 기관 감사패 수여식\n- 3부. 네트워킹 : 참석자 간 자율 네트워킹\n※ 상기 프로그램 일정 및 세부 내용은 운영 상황에 따라 일부 변경될 수 있습니다.\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n지원내용\n참여혜택\n- 유관기관 관계자들과의 네트워킹 기회 제공\n- 참여기업 대상 소정의 기념품 제공\n문의처\n서울창업허브 창동 운영팀\n02-3778-2723\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n[PDF] 포스터_성과공유회_서울창업허브창동.pdf\n바로보기\n다운로드\n포스터_성과공유회_서울창업허브창동.hwpx\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
+      "raw_fetched_at": "2026-12-23"
+    },
+    {
       "pbancSn": "179995",
       "title": "[글로벌진출] 82 On Stage: The Road to 82 Startup Week 2027 참가기업 모집",
       "agency": "주식회사 유나이티드코리안파운더스",
@@ -7026,6 +7141,253 @@
         "integrated_name": "2027 첨단산업 스케일업 참여 희망기업 수요조사",
         "apply_online": "https://ujbscaleup.netlify.app",
         "apply_guide": "ujbscaleup.netlify.app"
+      }
+    },
+    {
+      "pbancSn": "180022",
+      "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "agency": "호서대학교 서울창업보육센터",
+      "deadline": "2026-12-24",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+      "tier": "orange",
+      "note": "검토 매칭 (기술창업)",
+      "classify_evidence": {
+        "summary_reason": "검토 매칭 (기술창업)",
+        "category_hints": [
+          "budget"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-24",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": false,
+            "value": "서울",
+            "detail": "지자체 기관 의심 (창업보육센터: 호서대학교 서울창업보육센터)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만",
+            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
+          },
+          "exclude_target": {
+            "pass": true,
+            "value": "",
+            "detail": "자격 제한 없음"
+          },
+          "industry": {
+            "pass": true,
+            "detail": "업종 제한 없음"
+          },
+          "qualification": {
+            "pass": true,
+            "detail": "자격 제한 없음"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "region_keyword": {
+            "pass": false,
+            "detail": "지자체 기관 의심 (창업보육센터: 호서대학교 서울창업보육센터)"
+          },
+          "positive_hit": {
+            "pass": false,
+            "detail": "검토 매칭 (기술창업)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "orange",
+            "detail": "지자체 기관 의심 (창업보육센터: 호서대학교 서울창업보육센터)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (1년미만,2년미만,3년미만,5년미만,예비창업자)"
+          },
+          "industry": {
+            "level": "green",
+            "detail": "업종 제한 없음"
+          },
+          "nature": {
+            "level": "yellow",
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "qualification": {
+            "level": "green",
+            "detail": "자격 제한 없음"
+          }
+        },
+        "exclusion_flags": [
+          {
+            "axis": "region",
+            "severity": "high",
+            "msg": "지자체 기관 의심 (창업보육센터: 호서대학교 서울창업보육센터)"
+          }
+        ],
+        "audit_flags": [],
+        "tier_logic": "3순위 (아이디어·우회 가능): 검토 매칭 (기술창업)",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "structured": {
+        "pbanc_sn_int": 180022,
+        "integrated": true,
+        "recruiting": true,
+        "start_date": "2026-12-22",
+        "end_date": "2026-12-24",
+        "agency_type": "교육기관",
+        "biz_class": "시설ㆍ공간ㆍ보육",
+        "region": "서울",
+        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만",
+        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
+        "apply_target": "일반기업,1인 창조기업",
+        "apply_target_desc": "1) 신청일 현재 예비기술창업자 또는 창업 5년 미만인 기업\r\n2) 3개월 내 창업이 가능한 예비창업자\r\n3) 입주 후 주사업장(소재지)을 호서대학교 서울창업보육센터로 이전(필수)\r\n4) 기업부설연구소 및 연구개발전담부서 단독 입주 가능",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "『호서대학교 서울창업보육센터』에서는 혁신적인 아이디어와 기술력을 바탕으로 미래를 선도할 우수 창업기업을 아래와 같이 모집합니다.\r\n창업기업의 성공적인 성장을 지원하는 호서대학교 서울창업보육센터의 문을 두드려주시기 바랍니다.",
+        "integrated_name": "창업보육센터 지원",
+        "apply_online": "",
+        "apply_guide": ""
+      }
+    },
+    {
+      "pbancSn": "180017",
+      "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "agency": "서울시립대학교 창업지원단(캠퍼스타운)",
+      "deadline": "2026-12-27",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+      "tier": "orange",
+      "note": "검토 매칭 (임팩트)",
+      "classify_evidence": {
+        "summary_reason": "검토 매칭 (임팩트)",
+        "category_hints": [
+          "budget"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-27",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": false,
+            "value": "서울",
+            "detail": "서울 대학 (서울시립대)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "exclude_target": {
+            "pass": false,
+            "value": "",
+            "detail": "자격 한정 (외국인)"
+          },
+          "industry": {
+            "pass": true,
+            "detail": "업종 제한 없음"
+          },
+          "qualification": {
+            "pass": false,
+            "detail": "자격 한정 (외국인)"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "region_keyword": {
+            "pass": false,
+            "detail": "서울 대학 (서울시립대)"
+          },
+          "positive_hit": {
+            "pass": false,
+            "detail": "검토 매칭 (임팩트)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "orange",
+            "detail": "서울 대학 (서울시립대)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
+          },
+          "industry": {
+            "level": "green",
+            "detail": "업종 제한 없음"
+          },
+          "nature": {
+            "level": "yellow",
+            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
+          },
+          "qualification": {
+            "level": "orange",
+            "detail": "자격 한정 (외국인)"
+          }
+        },
+        "exclusion_flags": [
+          {
+            "axis": "region",
+            "severity": "high",
+            "msg": "서울 대학 (서울시립대)"
+          },
+          {
+            "axis": "qualification",
+            "severity": "high",
+            "msg": "자격 한정 (외국인)"
+          }
+        ],
+        "audit_flags": [],
+        "tier_logic": "3순위 (아이디어·우회 가능): 검토 매칭 (임팩트)",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "structured": {
+        "pbanc_sn_int": 180017,
+        "integrated": false,
+        "recruiting": true,
+        "start_date": "2026-12-21",
+        "end_date": "2026-12-27",
+        "agency_type": "교육기관",
+        "biz_class": "시설ㆍ공간ㆍ보육",
+        "region": "서울",
+        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하",
+        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
+        "apply_target_desc": "- 대표자가 39세 이하이며, 창업을 준비하는 예비창업자 또는 창업한지 7년 미만의 창업기업\r\n\r\n※ 신사업 창업 분야의 중소기업의 경우 업력 10년 이하\r\n※ 외국인 유학생 창업자는 연령제한 제외\r\n※ 제대군인은 복무기간 반영하여 적용",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "서울시립대학교 “서울 앵커 캠퍼스타운”에서는 창의적인 아이디어를 보유한 청년 예비창업자 및 7년 미만의 청년창업기업을 발굴하고, \r\n사업화 지원을 통한 청년창업을 활성화하기 위하여 「서울 임팩트 트랙 시스템」 창업경진대회를 개최하고, \r\n이를 통해 2027년 서울시립대학교 캠퍼스타운 입주기업을 모집하고자 \r\n아래와 같이 공고하오니, 관심 있는 기업들의 신청을 바랍니다.",
+        "integrated_name": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+        "apply_online": "https://forms.gle/qkoVB8svdYFyNRsB6",
+        "apply_guide": "campustown.uos.ac.kr/community/notice/150?boardEnName=notice"
       }
     },
     {
@@ -14606,6 +14968,128 @@
       }
     },
     {
+      "pbancSn": "180021",
+      "title": "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+      "agency": "대·중소기업·농어업협력재단 사무총장",
+      "deadline": "2027-01-07",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180021",
+      "tier": "orange",
+      "note": "structured 완전 매칭 (전국/사업화)",
+      "classify_evidence": {
+        "summary_reason": "structured 완전 매칭 (전국/사업화)",
+        "category_hints": [
+          "budget",
+          "rnd"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2027-01-07",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": true,
+            "value": "전국",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "exclude_target": {
+            "pass": true,
+            "value": "",
+            "detail": "자격 제한 없음"
+          },
+          "industry": {
+            "pass": false,
+            "detail": "업종 한정 (탄소)"
+          },
+          "qualification": {
+            "pass": true,
+            "detail": "자격 제한 없음"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "직접 자금성 (사업화)"
+          },
+          "region_keyword": {
+            "pass": true,
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "positive_hit": {
+            "pass": true,
+            "detail": "structured 완전 매칭 (전국/사업화)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "green",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "industry": {
+            "level": "orange",
+            "detail": "업종 한정 (탄소)"
+          },
+          "nature": {
+            "level": "green",
+            "detail": "직접 자금성 (사업화)"
+          },
+          "qualification": {
+            "level": "green",
+            "detail": "자격 제한 없음"
+          }
+        },
+        "exclusion_flags": [
+          {
+            "axis": "industry",
+            "severity": "high",
+            "msg": "업종 한정 (탄소)"
+          }
+        ],
+        "audit_flags": [],
+        "tier_logic": "3순위 (조건 충족하나 일부 축 제약): structured 완전 매칭 (전국/사업화)",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "structured": {
+        "pbanc_sn_int": 180021,
+        "integrated": false,
+        "recruiting": true,
+        "start_date": "2026-12-21",
+        "end_date": "2027-01-07",
+        "agency_type": "민간",
+        "biz_class": "사업화",
+        "region": "전국",
+        "biz_enyy": "1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
+        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
+        "apply_target_desc": "탄소감축 기술·제품·서비스를 보유하고, 감축효과의 정량화 및 외부사업 방법론 개발·개정·확대가 필요한 국내 중소기업·스타트업\r\n- 중소기업 확인 요건을 충족하는 기업\r\n- 관련 자료 제공, 현장 협조 및 검토 의견 반영이 가능한 기업\r\n※ 아이템 단위로 신청하며, 동일 기업의 복수 아이템도 각각 신청 가능\r\n※ 기존 방법론을 활용한 탄소감축 사업계획 수립·사업화 지원이 필요한 기업도 신청 가능(컨설팅 내용은 과제별로 조정될 수 있음)\r\n※ 초기 검증·실증 단계의 과제도 포함하되, 기술의 실체와 감축 원리를 설명할 수 있고 지원기간 내 필요한 자료 확보 및 방법론 개발 추진이 가능한 과제를 대상으로 검토",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "상생협력재단은 SK이노베이션 컨소시엄과 협력하여, 탄소감축 기술을 보유한 중소기업·스타트업에게 사전 검토부터 감축 방법론 개발까지 전주기 지원하는 「중소기업 탄소감축 상생협력(탄생) 지원과제」 참여 중소기업을 다음과 같이 모집하오니 많은 관심과 참여를 바랍니다.",
+        "integrated_name": "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+        "apply_online": "",
+        "apply_guide": "www.win-win.or.kr/kr/board/notice/boardView.do?bbsIdx=55258"
+      }
+    },
+    {
       "pbancSn": "itp_11421",
       "title": "[인천디자인교육센터] AI 기반 디자인 전략 기획 실무 (전액무료/ 재직자)",
       "agency": "인천테크노파크 디자인교육센터",
@@ -15152,7 +15636,7 @@
           "region": {
             "pass": false,
             "value": "경남",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "biz_enyy": {
             "pass": true,
@@ -15182,7 +15666,7 @@
           },
           "region_keyword": {
             "pass": false,
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "positive_hit": {
             "pass": true,
@@ -15193,7 +15677,7 @@
         "axis_scores": {
           "region": {
             "level": "orange",
-            "detail": "사업명에 지역 포함 (경남)"
+            "detail": "지역 한정 desc: '경상남도 소재'"
           },
           "stage": {
             "level": "green",
@@ -15216,7 +15700,7 @@
           {
             "axis": "region",
             "severity": "high",
-            "msg": "사업명에 지역 포함 (경남)"
+            "msg": "지역 한정 desc: '경상남도 소재'"
           },
           {
             "axis": "industry",
@@ -16582,25 +17066,23 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
-      "2026년 스타트업 법률지원사업 참여기업 모집공고(수정) (stale)",
-      "2027년도 종로청년창업센터 입주기업 모집 안내"
-    ],
+    "expired": [],
     "new_added": [
-      "[인천디자인교육센터] AI 기반 디자인 전략 기획 실무 (전액무료/ 재직자)",
-      "[인천디자인교육센터] 재직자 대상 디자인 교육 1월 수강생 모집"
+      "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+      "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "2026년 서울창업허브 창동 성과공유회"
     ],
     "updated_today": [],
     "stats": {
       "green": 17,
-      "yellow": 21,
-      "orange": 82,
+      "yellow": 22,
+      "orange": 85,
       "red_excluded": 0,
-      "expired_removed": 3,
-      "total_pool": 120,
-      "rss_total": 110,
-      "raw_fetched": 32
+      "expired_removed": 0,
+      "total_pool": 124,
+      "rss_total": 114,
+      "raw_fetched": 33
     }
   },
   "history": [
@@ -16876,11 +17358,11 @@
     },
     {
       "date": "2026-12-23",
-      "at_kst": "2026-12-23T01:32:55+09:00",
-      "new": 2,
+      "at_kst": "2026-12-23T06:10:55+09:00",
+      "new": 4,
       "updated": 0,
-      "expired": 3,
-      "total": 120,
+      "expired": 0,
+      "total": 124,
       "red_excluded": 0
     }
   ]
