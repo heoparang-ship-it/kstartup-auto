@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "last_updated": "2026-12-25",
-  "updated_at_kst": "2026-12-25T01:12:40+09:00",
+  "updated_at_kst": "2026-12-25T05:57:34+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -3894,6 +3894,123 @@
       "raw_fetched_at": "2026-12-19"
     },
     {
+      "pbancSn": "180030",
+      "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+      "agency": "중소벤처기업부",
+      "deadline": "2027-01-14",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+      "tier": "green",
+      "note": "structured 완전 매칭 (전국/사업화)",
+      "classify_evidence": {
+        "summary_reason": "structured 완전 매칭 (전국/사업화)",
+        "category_hints": [
+          "budget"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2027-01-14",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": true,
+            "value": "전국",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "exclude_target": {
+            "pass": true,
+            "value": "",
+            "detail": "자격 제한 없음"
+          },
+          "industry": {
+            "pass": true,
+            "detail": "업종 제한 없음"
+          },
+          "qualification": {
+            "pass": true,
+            "detail": "자격 제한 없음"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "직접 자금성 (사업화)"
+          },
+          "region_keyword": {
+            "pass": true,
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "positive_hit": {
+            "pass": true,
+            "detail": "structured 완전 매칭 (전국/사업화)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "green",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만)"
+          },
+          "industry": {
+            "level": "green",
+            "detail": "업종 제한 없음"
+          },
+          "nature": {
+            "level": "green",
+            "detail": "직접 자금성 (사업화)"
+          },
+          "qualification": {
+            "level": "green",
+            "detail": "자격 제한 없음"
+          }
+        },
+        "exclusion_flags": [],
+        "audit_flags": [],
+        "tier_logic": "1순위: 5축 모두 green + 강한 긍정 매칭",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "structured": {
+        "pbanc_sn_int": 180030,
+        "integrated": false,
+        "recruiting": true,
+        "start_date": "2026-12-17",
+        "end_date": "2027-01-14",
+        "agency_type": "공공기관",
+        "biz_class": "사업화",
+        "region": "전국",
+        "biz_enyy": "1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
+        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
+        "apply_target_desc": "창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\r\n* 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "창의적인 아이디어를 보유한 도전자들의 지원·보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.",
+        "integrated_name": "모두의 창업 프로젝트",
+        "apply_online": "",
+        "apply_guide": ""
+      },
+      "raw_content": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고\n지원분야\n사업화\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n모두의창업실\n지역\n전국\n접수기간\n2026-12-17 ~ 2027-01-14 16:00\n주관기관명\n창업진흥원\n대상\n전체\n창업업력\n1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만\n연락처\n1357\n공고 제2026-696호\n2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고\n창의적인 아이디어를 보유한 도전자들의 지원·보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.\n2025년 12월 24일\n중소벤처기업부\n신청방법 및 대상\n신청기간\n2026.12.17(목) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2027.01.14(목) 16:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n(일반/기술) 신청하기\n(로컬) 신청하기\n신청대상\n창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\n* 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유\n제외대상\n모집공고 참조\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n공문 및 사업계획서, 증빙서류 각 1부\n[필수]\n- 공문 및 사업계획서\n- 신청 요건 증빙서류\n- 개인정보 이용 동의서\n[해당시]\n- 기업신용평가등급 확인서(민간기관(단체))\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n모집공고 참조\n서면평가\n지원내용\n모집공고 참조\n문의처\n시스템 및 사업 문의\n- 국번없이 1357\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n[공고 제2026-696호] 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.pdf\n바로보기\n다운로드\n[공고 제2026-696호]2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.hwpx\n바로보기\n다운로드\n(붙임) 2027년 모두의 창업 프로젝트 멘토기관 사업계획서(양식).hwpx\n바로보기\n다운로드\n(별첨1) 2027년 모두의 창업 프로젝트 멘토기관 증빙서류(양식).hwpx\n바로보기\n다운로드\n(별첨2) 2027년 모두의 창업 프로젝트 멘토기관 사업설명회 안내문.hwpx\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n목록",
+      "raw_fetched_at": "2026-12-25"
+    },
+    {
       "pbancSn": "itp_11307",
       "title": "G20 인천 유치 응원 영상 공모전 공고",
       "agency": "인천테크노파크 문화콘텐츠센터",
@@ -7548,6 +7665,128 @@
         "preferential": "",
         "content": "영산대학교 그린창업보육센터는 기술력과 사업역량을 겸비한 창업자 및 예비창업자를 대상으로 모집하여 여러 지원 혜택을 통하여 유망한 기업으로 성장할 수 있도록 육성하고자 아래와 같이 입주업체를 모집하오니 많은 신청 바랍니다.",
         "integrated_name": "창업보육센터 지원",
+        "apply_online": "",
+        "apply_guide": ""
+      }
+    },
+    {
+      "pbancSn": "180027",
+      "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+      "agency": "한국생산성본부",
+      "deadline": "2026-12-30",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
+      "tier": "orange",
+      "note": "검토 매칭 (전국/글로벌)",
+      "classify_evidence": {
+        "summary_reason": "검토 매칭 (전국/글로벌)",
+        "category_hints": [
+          "rnd",
+          "global"
+        ],
+        "rule_checks": {
+          "recruiting": {
+            "pass": true,
+            "value": "True",
+            "detail": "모집 중"
+          },
+          "deadline": {
+            "pass": true,
+            "value": "2026-12-30",
+            "detail": "마감 전"
+          },
+          "region": {
+            "pass": true,
+            "value": "전국",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "biz_enyy": {
+            "pass": true,
+            "value": "7년미만",
+            "detail": "업력 허용 (7년미만)"
+          },
+          "exclude_target": {
+            "pass": true,
+            "value": "",
+            "detail": "자격 제한 없음"
+          },
+          "industry": {
+            "pass": false,
+            "detail": "업종 한정 (에너지)"
+          },
+          "qualification": {
+            "pass": true,
+            "detail": "자격 제한 없음"
+          },
+          "stage": {
+            "pass": true,
+            "detail": "업력 허용 (7년미만)"
+          },
+          "nature": {
+            "pass": true,
+            "detail": "간접 지원성 (글로벌)"
+          },
+          "region_keyword": {
+            "pass": true,
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "positive_hit": {
+            "pass": false,
+            "detail": "검토 매칭 (전국/글로벌)"
+          }
+        },
+        "risk_flags": [],
+        "axis_scores": {
+          "region": {
+            "level": "green",
+            "detail": "지역 허용 (structured=전국)"
+          },
+          "stage": {
+            "level": "green",
+            "detail": "업력 허용 (7년미만)"
+          },
+          "industry": {
+            "level": "orange",
+            "detail": "업종 한정 (에너지)"
+          },
+          "nature": {
+            "level": "yellow",
+            "detail": "간접 지원성 (글로벌)"
+          },
+          "qualification": {
+            "level": "green",
+            "detail": "자격 제한 없음"
+          }
+        },
+        "exclusion_flags": [
+          {
+            "axis": "industry",
+            "severity": "high",
+            "msg": "업종 한정 (에너지)"
+          }
+        ],
+        "audit_flags": [],
+        "tier_logic": "3순위 (아이디어·우회 가능): 검토 매칭 (전국/글로벌)",
+        "classify_version": "v8.3"
+      },
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "structured": {
+        "pbanc_sn_int": 180027,
+        "integrated": false,
+        "recruiting": true,
+        "start_date": "2026-12-24",
+        "end_date": "2026-12-30",
+        "agency_type": "교육기관",
+        "biz_class": "글로벌",
+        "region": "전국",
+        "biz_enyy": "7년미만",
+        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
+        "apply_target": "일반인,연구기관,일반기업,1인 창조기업",
+        "apply_target_desc": "• 공고일(2026. 12. 24.) 기준 사업자등록을 마친 창업 7년 이내 한국 기업(법인 또는 개인사업자)\r\n•  3개 분야(산업자동화, 사이버보안, 그린에너지) 중 하나 이상의 기술·제품·서비스를 핵심 사업으로 보유한 기업- 요르단 및 중동 시장 진출 의지가 있고, 현지 기업·기관과 기술협력 또는 실증(PoC)을 추진할 의향이 있는 기업\r\n•  참가자(기업당 1인)가 영어로 사업 소개와 상담을 직접 할 수 있는 기업(필수)\r\n•  2027. 1. 8.(금) ~ 1. 13.(수) 출장 일정 전체에 참가할 수 있는 기업",
+        "exclude_target": "",
+        "preferential": "",
+        "content": "한국생산성본부(KPC)는 한국국제협력단(KOICA) 재원 「한-요르단 공학기술훈련원(KJTIET) 설립사업」 PMC 수행기관으로서, 2027년 1월 12일 요르단대학교에서 열리는 제1회 기술융합포럼에 참가할 산업자동화·사이버보안·그린에너지 분야 한국 스타트업을 다음과 같이 모집합니다.",
+        "integrated_name": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
         "apply_online": "",
         "apply_guide": ""
       }
@@ -16740,23 +16979,21 @@
     }
   ],
   "_meta": {
-    "expired": [
-      "2027 첨단산업 스케일업 참여 희망기업 수요조사",
-      "호서대학교 서울창업보육센터 신규입주모집 공고"
-    ],
+    "expired": [],
     "new_added": [
-      "「인천혁신모펀드 제6호」 4차 출자사업(일반출자) 공고"
+      "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+      "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모"
     ],
     "updated_today": [],
     "stats": {
-      "green": 19,
+      "green": 20,
       "yellow": 22,
-      "orange": 81,
+      "orange": 82,
       "red_excluded": 0,
-      "expired_removed": 2,
-      "total_pool": 122,
-      "rss_total": 111,
-      "raw_fetched": 34
+      "expired_removed": 0,
+      "total_pool": 124,
+      "rss_total": 112,
+      "raw_fetched": 35
     }
   },
   "history": [
@@ -17032,11 +17269,11 @@
     },
     {
       "date": "2026-12-25",
-      "at_kst": "2026-12-25T01:12:40+09:00",
-      "new": 1,
+      "at_kst": "2026-12-25T05:57:34+09:00",
+      "new": 2,
       "updated": 0,
-      "expired": 2,
-      "total": 122,
+      "expired": 0,
+      "total": 124,
       "red_excluded": 0
     }
   ]
