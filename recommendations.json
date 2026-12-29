@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "last_updated": "2026-12-29",
-  "updated_at_kst": "2026-12-29T09:21:58+09:00",
+  "last_updated": "2026-12-30",
+  "updated_at_kst": "2026-12-30T02:00:24+09:00",
   "red_count_today": 0,
   "reds_today": [
     {
@@ -2407,123 +2407,6 @@
   ],
   "items": [
     {
-      "pbancSn": "180000",
-      "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고",
-      "agency": "창업진흥원장",
-      "deadline": "2026-12-29",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
-      "tier": "green",
-      "note": "structured 완전 매칭 (전국/사업화)",
-      "classify_evidence": {
-        "summary_reason": "structured 완전 매칭 (전국/사업화)",
-        "category_hints": [
-          "budget"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-29",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "직접 자금성 (사업화)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "structured 완전 매칭 (전국/사업화)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "green",
-            "detail": "직접 자금성 (사업화)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "1순위: 5축 모두 green + 강한 긍정 매칭",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
-      "structured": {
-        "pbanc_sn_int": 180000,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-12-16",
-        "end_date": "2026-12-29",
-        "agency_type": "공공기관",
-        "biz_class": "사업화",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "일반기업",
-        "apply_target_desc": "대ㆍ중견기업 자격요건 및 추천 스타트업 요건을 충족하는 국내ㆍ외 대ㆍ중견기업",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "초격차 분야 유망기업의 혁신성장을 지원하고 우수 창업기업을 발굴하기 위해 「초격차 스타트업 프로젝트」민간검증 트랙 추천기업을 모집하오니\r\n 국내ㆍ외 대ㆍ중견기업의 많은 관심과 참여 바랍니다.",
-        "integrated_name": "초격차 스타트업 프로젝트",
-        "apply_online": "",
-        "apply_guide": ""
-      },
-      "raw_content": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고\n지원분야\n사업화\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n딥테크전략실\n지역\n전국\n접수기간\n2026-12-16 ~ 2026-12-29 23:59\n주관기관명\n창업진흥원\n대상\n일반기업\n창업업력\n전체\n연락처\n044-410-1687\n창업진흥원 공고 제2026-097호\n「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고\n초격차 분야 유망기업의 혁신성장을 지원하고 우수 창업기업을 발굴하기 위해 「초격차 스타트업 프로젝트」민간검증 트랙 추천기업을 모집하오니\n국내ㆍ외 대ㆍ중견기업의 많은 관심과 참여 바랍니다.\n2026년 12월 16일\n창업진흥원장\n신청방법 및 대상\n신청기간\n2026.12.16(수) 16:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.29(화) 23:59\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n이메일 접수 : dips_cho@sba.seoul.kr\n신청대상\n대ㆍ중견기업 자격요건 및 추천 스타트업 요건을 충족하는 국내ㆍ외 대ㆍ중견기업\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n민간검증트랙 스타트업 추천서\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n대중견기업 대상 수요조사 후 심의 과정을 통해 기술 분야별 선정 규모 확정 및 추천권 배정\n지원내용\n초격차 스타트업 프로젝트 민간검증 트랙 추천권 부여\n문의처\n02-812-2298, 2293\n서울경제진흥원(SBA) 초격차기업육성팀\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.hwpx\n바로보기\n다운로드\n2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.pdf\n바로보기\n다운로드\n민간검증트랙 스타트업 추천서.hwpx\n바로보기\n다운로드\n민간검증트랙 스타트업 추천서.docx\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n목록",
-      "raw_fetched_at": "2026-12-19"
-    },
-    {
       "pbancSn": "179984",
       "title": "[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
       "agency": "한국전자정보통신산업진흥회",
@@ -2617,7 +2500,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179984,
         "integrated": false,
@@ -2734,7 +2617,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179997,
         "integrated": false,
@@ -2796,7 +2679,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "structured 완전 매칭 (전국/사업화)",
       "connect": "",
       "classify_evidence": {
@@ -2983,7 +2866,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176076,
         "integrated": false,
@@ -3219,7 +3102,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179675,
         "integrated": false,
@@ -3288,7 +3171,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11395",
@@ -3395,7 +3278,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180016,
         "integrated": false,
@@ -3464,7 +3347,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11425",
@@ -3684,7 +3567,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180030,
         "integrated": false,
@@ -3753,7 +3636,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11307",
@@ -3812,7 +3695,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11404",
@@ -3915,7 +3798,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179902,
         "integrated": false,
@@ -3984,7 +3867,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11139",
@@ -4087,7 +3970,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180009,
         "integrated": false,
@@ -4110,123 +3993,6 @@
       },
       "raw_content": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고\n지원분야\n사업화\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n사업관리실\n지역\n전국\n접수기간\n2026-12-23 ~ 2027-12-31 23:59\n주관기관명\n창업진흥원\n대상\n전체\n창업업력\n전체\n연락처\n1357\n공고 제2026-693호\n2027년 중앙부처 및 지방정부 창업지원사업 통합공고\n｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.\n2026년 12월 24일\n중소벤처기업부장관\n신청방법 및 대상\n신청기간\n2026.12.23(수) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2027.12.31(금) 23:59\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n각 지원사업 모집 공고문 참고\n신청대상\n각 지원사업 모집 공고문 참고\n제외대상\n각 지원사업 모집 공고문 참고\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n각 지원사업 모집 공고문 참고\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n각 지원사업 모집 공고문 참고\n지원내용\n각 지원사업 모집 공고문 참고\n문의처\n각 지원사업 모집 공고문 참고\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).hwpx\n바로보기\n다운로드\n(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).pdf\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n목록",
       "raw_fetched_at": "2026-12-24"
-    },
-    {
-      "pbancSn": "179994",
-      "title": "CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로",
-      "agency": "The Bridge Circle (TBC)",
-      "deadline": "2026-12-29",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179994",
-      "tier": "yellow",
-      "note": "검토 매칭 (전국/판로ㆍ해외진출)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (전국/판로ㆍ해외진출)",
-        "category_hints": [
-          "global"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-29",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": true,
-            "value": "전국",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (판로ㆍ해외진출)"
-          },
-          "region_keyword": {
-            "pass": true,
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "positive_hit": {
-            "pass": true,
-            "detail": "검토 매칭 (전국/판로ㆍ해외진출)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "green",
-            "detail": "지역 허용 (structured=전국)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (10년미만,1년미만,2년미만,3년미만,5년미만,7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (판로ㆍ해외진출)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [],
-        "audit_flags": [],
-        "tier_logic": "2순위: 모든 축 green/yellow, 검토 매칭 (전국/판로ㆍ해외진출)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
-      "structured": {
-        "pbanc_sn_int": 179994,
-        "integrated": false,
-        "recruiting": true,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-29",
-        "agency_type": "민간",
-        "biz_class": "판로ㆍ해외진출",
-        "region": "전국",
-        "biz_enyy": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-        "age_range": "만 20세 미만,만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "CES 2027에 참가하는 국내 스타트업의 창업자 및 해외사업·영업 담당자 가운데 미국 바이어·투자자 미팅을 준비하는 분",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "CES 2027에 참가하는 한국 스타트업을 대상으로 미국 바이어·투자자 미팅 준비와 후속 미팅 실무를 다루는 온라인 웨비나를 개최합니다.",
-        "integrated_name": "CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로",
-        "apply_online": "https://luma.com/cazkgtzi",
-        "apply_guide": "luma.com/cazkgtzi"
-      },
-      "raw_content": "CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로\n사업안내 바로가기\n지원분야\n판로ㆍ해외진출\n대상연령\n전체\n기관구분\n민간\n담당부서\n사업\n지역\n전국\n접수기간\n2026-12-07 ~ 2026-12-29 17:00\n주관기관명\n주식회사 코발트\n대상\n전체\n창업업력\n전체\n연락처\n070-7761-7627\nCES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로\n※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담\nCES 2027에 참가하는 한국 스타트업을 대상으로 미국 바이어·투자자 미팅 준비와 후속 미팅 실무를 다루는 온라인 웨비나를 개최합니다.\n2026년 12월 14일\nThe Bridge Circle (TBC)\n신청방법 및 대상\n신청기간\n2026.12.07(월) 00:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.29(화) 17:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\nCES 2027에 참가하는 국내 스타트업의 창업자 및 해외사업·영업 담당자 가운데 미국 바이어·투자자 미팅을 준비하는 분\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n기본양식\n온라인 신청\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n온라인 신청\n선착순\n교육안내\n온라인\n12월 29일(화) 오후 6시, 웨비나 참가비(교육비) 무료\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n문의처\nTBC\nstella@cobalt.run\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담\n첨부파일 일괄 다운로드\nTBC_CES2027_Alt_Text.txt\n바로보기\n다운로드\nTBC_CES2027_Webinar.png\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "raw_fetched_at": "2026-12-19"
     },
     {
       "source": "kstartup",
@@ -4266,7 +4032,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "검토 매칭 (전국/멘토링ㆍ컨설팅ㆍ교육)",
       "connect": "",
       "classify_evidence": {
@@ -4448,7 +4214,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176129,
         "integrated": false,
@@ -4565,7 +4331,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 175366,
         "integrated": false,
@@ -4682,7 +4448,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178023,
         "integrated": false,
@@ -4799,7 +4565,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177844,
         "integrated": false,
@@ -5031,7 +4797,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178850,
         "integrated": false,
@@ -5149,7 +4915,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-05-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177837,
         "integrated": false,
@@ -5267,7 +5033,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179853,
         "integrated": false,
@@ -5382,7 +5148,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180023,
         "integrated": false,
@@ -5503,7 +5269,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179992,
         "integrated": false,
@@ -5618,7 +5384,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179901,
         "integrated": false,
@@ -5733,7 +5499,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179890,
         "integrated": false,
@@ -5848,7 +5614,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180011,
         "integrated": false,
@@ -5969,7 +5735,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180026,
         "integrated": false,
@@ -6086,7 +5852,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180004,
         "integrated": false,
@@ -6155,7 +5921,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11347",
@@ -6260,7 +6026,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177721,
         "integrated": false,
@@ -6375,7 +6141,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 171419,
         "integrated": false,
@@ -6399,128 +6165,6 @@
       "raw_content": "[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\n지원분야\n인력\n대상연령\n전체\n기관구분\n공공기관\n담당부서\n글로벌진출팀\n지역\n전국\n접수기간\n2024-12-03 ~ 2026-12-30 00:00\n주관기관명\n창업진흥원\n대상\n전체\n창업업력\n전체\n연락처\n02-3440-7348\nMinistry of SMEs and Startups Announcement No. 2024 – 592\n[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\nWe are pleased to announce that applications for recommendations for the \"Startup Korea Special Visa\" will be accepted on a rolling basis, and this visa will be issued upon the recommendation of the Ministry of SMEs and Startups (“MSS”), following an evaluation of the startup’s feasibility and innovativeness.\n2024년 12월 03일\nMinister of SMEs and Startups\n신청방법 및 대상\n신청기간\n2024.12.03(화) 18:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t~\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2026.12.30(수) 00:00\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\nRepresentative of a (prospective) startup who is not a Korean national and The (prospective) startup must meet the eligibility criteria outlined in the Support for Small and Medium Enterprise Establishment Act.\n* Reference to the Announcement\n제외대상\n* Reference to the Announcement\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\nRecommendation application form\nBusiness plan\nA copy of passport or alien registration certificate\nA copy of corporate registration certificate or business registration certificate\nCo-representative verification document issued by the K-Scouter    (if necessary)\nConsent to provision, use and collection of personal information\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\nEvaluation Process\nEvaluation will be conducted in the following order\n(1) Review of requirements → (2) Presentation evaluation → (3) The jugding committee\n지원내용\nIssuance of「Startup Korea Special Visa」recommendation letter\n문의처\n(Questions on application) Global Startup Center\n-E-mail : startup.korea.visa@gmail.com\n-Phone : +82-2-3440-7346 (Office Hour : 9am-6pm, Korean Time)\n(Other questions) KISED Global Expansion Team\n-E-mail : now@kised.or.kr\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 \t되오니\n이점 유의하여 주시기 바랍니다.\n첨부파일 일괄 다운로드\n241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf\n바로보기\n다운로드\nAnnouncement on Application for Recommendations for the “Startup Korea Special Visa”.pdf\n바로보기\n다운로드\nRecommendation application form.docx\n바로보기\n다운로드\nBusiness Plan.docx\n바로보기\n다운로드\nConsent to provision, use and co",
       "raw_fetched_at": "2026-05-05",
       "last_changed_at": "2026-11-25"
-    },
-    {
-      "pbancSn": "179910",
-      "title": "동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고",
-      "agency": "동국대학교 창업보육센터",
-      "deadline": "2026-12-29",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910",
-      "tier": "orange",
-      "note": "검토 매칭 (플랫폼)",
-      "classify_evidence": {
-        "summary_reason": "검토 매칭 (플랫폼)",
-        "category_hints": [
-          "ai",
-          "budget"
-        ],
-        "rule_checks": {
-          "recruiting": {
-            "pass": true,
-            "value": "True",
-            "detail": "모집 중"
-          },
-          "deadline": {
-            "pass": true,
-            "value": "2026-12-29",
-            "detail": "마감 전"
-          },
-          "region": {
-            "pass": false,
-            "value": "서울",
-            "detail": "지자체 기관 의심 (창업보육센터: 동국대학교 창업보육센터)"
-          },
-          "biz_enyy": {
-            "pass": true,
-            "value": "예비창업자,7년미만",
-            "detail": "업력 허용 (7년미만,예비창업자)"
-          },
-          "exclude_target": {
-            "pass": true,
-            "value": "",
-            "detail": "자격 제한 없음"
-          },
-          "industry": {
-            "pass": true,
-            "detail": "업종 제한 없음"
-          },
-          "qualification": {
-            "pass": true,
-            "detail": "자격 제한 없음"
-          },
-          "stage": {
-            "pass": true,
-            "detail": "업력 허용 (7년미만,예비창업자)"
-          },
-          "nature": {
-            "pass": true,
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "region_keyword": {
-            "pass": false,
-            "detail": "지자체 기관 의심 (창업보육센터: 동국대학교 창업보육센터)"
-          },
-          "positive_hit": {
-            "pass": false,
-            "detail": "검토 매칭 (플랫폼)"
-          }
-        },
-        "risk_flags": [],
-        "axis_scores": {
-          "region": {
-            "level": "orange",
-            "detail": "지자체 기관 의심 (창업보육센터: 동국대학교 창업보육센터)"
-          },
-          "stage": {
-            "level": "green",
-            "detail": "업력 허용 (7년미만,예비창업자)"
-          },
-          "industry": {
-            "level": "green",
-            "detail": "업종 제한 없음"
-          },
-          "nature": {
-            "level": "yellow",
-            "detail": "간접 지원성 (시설ㆍ공간ㆍ보육)"
-          },
-          "qualification": {
-            "level": "green",
-            "detail": "자격 제한 없음"
-          }
-        },
-        "exclusion_flags": [
-          {
-            "axis": "region",
-            "severity": "high",
-            "msg": "지자체 기관 의심 (창업보육센터: 동국대학교 창업보육센터)"
-          }
-        ],
-        "audit_flags": [],
-        "tier_logic": "3순위 (아이디어·우회 가능): 검토 매칭 (플랫폼)",
-        "classify_version": "v8.3"
-      },
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
-      "structured": {
-        "pbanc_sn_int": 179910,
-        "integrated": true,
-        "recruiting": true,
-        "start_date": "2026-11-27",
-        "end_date": "2026-12-29",
-        "agency_type": "교육기관",
-        "biz_class": "시설ㆍ공간ㆍ보육",
-        "region": "서울",
-        "biz_enyy": "예비창업자,7년미만",
-        "age_range": "만 20세 이상 ~ 만 39세 이하,만 40세 이상",
-        "apply_target": "대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-        "apply_target_desc": "- 우수한 기술 또는 아이템을 보유한 플랫폼·AI 분야 예비창업자 또는 창업 7년 이내 초기 창업기업\r\n※ 공고일 기준이며, 예비창업자는 입주 후 3개월 이내 사업자 등록 가능자\r\n\r\n- 입주 확정 시, 본점 소재지를 창업보육센터로 이전 가능한 기업\r\n※ 단, 사업자 시설 활용 및 공동연구 목적으로 기업부설연구소 또는 연구개발전담부서(지사)가 입주하는 경우 본사가 입주한 것으로 간주",
-        "exclude_target": "",
-        "preferential": "",
-        "content": "동국대학교 창업보육센터에서는 동국 블루칩으로써 성장과 발전을 함께 도모할 (예비)창업기업을 발굴 및 육성하기 위해 신규 입주기업 모집 공고를 진행하오니 입주를 희망하는 기업은 아래 공고를 참고하여 지원해주시기 바랍니다.",
-        "integrated_name": "창업보육센터 지원",
-        "apply_online": "",
-        "apply_guide": "dvic.dongguk.edu/dvic5_7/77"
-      }
     },
     {
       "pbancSn": "178453",
@@ -6626,7 +6270,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178453,
         "integrated": true,
@@ -6748,7 +6392,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180027,
         "integrated": false,
@@ -6874,7 +6518,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177922,
         "integrated": false,
@@ -6935,7 +6579,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 지자체 기관 의심 (창업보육센터: 남서울대학교 창업보육센터)",
       "connect": "",
       "classify_evidence": {
@@ -7072,7 +6716,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 지자체 기관 의심 (재단법인 접두사: (재)충북과학기술혁신원장)",
       "connect": "",
       "classify_evidence": {
@@ -7207,7 +6851,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "검토 매칭 (전국/멘토링ㆍ컨설팅ㆍ교육)",
       "connect": "",
       "classify_evidence": {
@@ -7340,7 +6984,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: 대구노동권익센터)",
       "connect": "",
       "classify_evidence": {
@@ -7470,7 +7114,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 지자체 기관 의심 (재단법인 접두사: (재)창원산업진흥원)",
       "connect": "",
       "classify_evidence": {
@@ -7603,7 +7247,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: (사)부산경영자총협회)",
       "connect": "",
       "classify_evidence": {
@@ -7741,7 +7385,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 기관 지역 한정 (agency: 대구노동권익센터)",
       "connect": "",
       "classify_evidence": {
@@ -7932,7 +7576,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176856,
         "integrated": false,
@@ -8053,7 +7697,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176855,
         "integrated": false,
@@ -8172,7 +7816,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176810,
         "integrated": false,
@@ -8291,7 +7935,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176741,
         "integrated": false,
@@ -8412,7 +8056,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176739,
         "integrated": false,
@@ -8531,7 +8175,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176566,
         "integrated": false,
@@ -8654,7 +8298,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176563,
         "integrated": false,
@@ -8775,7 +8419,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176497,
         "integrated": true,
@@ -8904,7 +8548,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176442,
         "integrated": false,
@@ -9031,7 +8675,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176224,
         "integrated": false,
@@ -9157,7 +8801,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 175849,
         "integrated": true,
@@ -9289,7 +8933,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 173424,
         "integrated": false,
@@ -9409,7 +9053,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178017,
         "integrated": true,
@@ -9530,7 +9174,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-13",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178113,
         "integrated": false,
@@ -9654,7 +9298,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177957,
         "integrated": false,
@@ -9785,7 +9429,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177970,
         "integrated": false,
@@ -9906,7 +9550,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178214,
         "integrated": true,
@@ -10032,7 +9676,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178445,
         "integrated": false,
@@ -10153,7 +9797,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178489,
         "integrated": false,
@@ -10281,7 +9925,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178527,
         "integrated": true,
@@ -10403,7 +10047,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177432,
         "integrated": false,
@@ -10526,7 +10170,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178835,
         "integrated": false,
@@ -10647,7 +10291,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-08-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 178990,
         "integrated": false,
@@ -10892,7 +10536,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179258,
         "integrated": false,
@@ -11015,7 +10659,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179618,
         "integrated": false,
@@ -11134,7 +10778,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179704,
         "integrated": false,
@@ -11262,7 +10906,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179866,
         "integrated": true,
@@ -11381,7 +11025,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179921,
         "integrated": false,
@@ -11502,7 +11146,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179938,
         "integrated": true,
@@ -11623,7 +11267,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179937,
         "integrated": false,
@@ -11744,7 +11388,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179933,
         "integrated": false,
@@ -11871,7 +11515,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179930,
         "integrated": false,
@@ -11992,7 +11636,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179925,
         "integrated": false,
@@ -12111,7 +11755,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179969,
         "integrated": true,
@@ -12232,7 +11876,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179996,
         "integrated": false,
@@ -12360,7 +12004,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179976,
         "integrated": false,
@@ -12482,7 +12126,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180010,
         "integrated": false,
@@ -12603,7 +12247,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180003,
         "integrated": false,
@@ -12724,7 +12368,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180020,
         "integrated": false,
@@ -12845,7 +12489,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179920,
         "integrated": false,
@@ -12971,7 +12615,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180012,
         "integrated": false,
@@ -13098,7 +12742,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180007,
         "integrated": false,
@@ -13220,7 +12864,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179951,
         "integrated": false,
@@ -13349,7 +12993,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179985,
         "integrated": false,
@@ -13476,7 +13120,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179979,
         "integrated": false,
@@ -13600,7 +13244,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180033,
         "integrated": false,
@@ -13719,7 +13363,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179980,
         "integrated": false,
@@ -13840,7 +13484,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179999,
         "integrated": false,
@@ -13962,7 +13606,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180021,
         "integrated": false,
@@ -14029,7 +13673,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11421",
@@ -14138,7 +13782,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180018,
         "integrated": false,
@@ -14259,7 +13903,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180025,
         "integrated": true,
@@ -14378,7 +14022,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180029,
         "integrated": false,
@@ -14511,7 +14155,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180028,
         "integrated": false,
@@ -14578,7 +14222,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11429",
@@ -14699,7 +14343,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180014,
         "integrated": true,
@@ -14821,7 +14465,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180019,
         "integrated": false,
@@ -14947,7 +14591,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180032,
         "integrated": true,
@@ -15014,7 +14658,7 @@
         "classify_version": "v8.3-itp"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "source_kind": "itp",
         "itp_seq": "11420",
@@ -15062,7 +14706,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "검토 매칭 (TIPS)",
       "connect": "",
       "classify_evidence": {
@@ -15265,7 +14909,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176085,
         "integrated": false,
@@ -15389,7 +15033,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179595,
         "integrated": false,
@@ -15510,7 +15154,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 180013,
         "integrated": false,
@@ -15632,7 +15276,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 175817,
         "integrated": false,
@@ -15752,7 +15396,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179656,
         "integrated": false,
@@ -15877,7 +15521,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179685,
         "integrated": true,
@@ -15996,7 +15640,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 179577,
         "integrated": false,
@@ -16115,7 +15759,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177944,
         "integrated": false,
@@ -16234,7 +15878,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-05-05",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 177493,
         "integrated": false,
@@ -16355,7 +15999,7 @@
         "classify_version": "v8.3"
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "structured": {
         "pbanc_sn_int": 176286,
         "integrated": false,
@@ -16417,7 +16061,7 @@
       "nogo_match": false,
       "source_priority": 2,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "note": "3순위 (참고용): 사업명에 지역 포함 (부산)",
       "connect": "",
       "classify_evidence": {
@@ -16515,36 +16159,25 @@
     }
   ],
   "_meta": {
-    "expired": [],
-    "new_added": [
-      "2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고",
-      "서대문구-서울시립대학교 창업지원센터 입주기업 모집",
-      "[서귀포시 스타트업베이] 2027년 서귀포시 STARTUPBAY 입주기업 9기 추가 모집(~1/13)",
-      "2026년 강원연구개발특구육성(R&D)사업」강원 특구 배치 프로그램 2기",
-      "[인천디자인교육센터] AI 에이전트 기반 디자인 리서치 대시보드 구축 (전액무료/ 재직자)"
+    "expired": [
+      "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고",
+      "CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로",
+      "동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고"
     ],
+    "new_added": [],
     "updated_today": [],
     "stats": {
-      "green": 17,
-      "yellow": 20,
-      "orange": 83,
+      "green": 16,
+      "yellow": 19,
+      "orange": 82,
       "red_excluded": 0,
-      "expired_removed": 0,
-      "total_pool": 120,
-      "rss_total": 107,
-      "raw_fetched": 31
+      "expired_removed": 3,
+      "total_pool": 117,
+      "rss_total": 104,
+      "raw_fetched": 29
     }
   },
   "history": [
-    {
-      "date": "2026-11-29",
-      "at_kst": "2026-11-29T07:18:43+09:00",
-      "new": 0,
-      "updated": 0,
-      "expired": 0,
-      "total": 189,
-      "red_excluded": 0
-    },
     {
       "date": "2026-11-30",
       "at_kst": "2026-11-30T07:21:42+09:00",
@@ -16813,6 +16446,15 @@
       "updated": 0,
       "expired": 0,
       "total": 120,
+      "red_excluded": 0
+    },
+    {
+      "date": "2026-12-30",
+      "at_kst": "2026-12-30T02:00:24+09:00",
+      "new": 0,
+      "updated": 0,
+      "expired": 3,
+      "total": 117,
       "red_excluded": 0
     }
   ]
